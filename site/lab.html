@@ -54,7 +54,7 @@
   planes suffice</strong>. For (17, 19, 97) at dials (0, 0, 12), all three Hit at exactly two ticks, 96 and 240, of the
   joint period 288. <strong>No pair</strong> of planes below 3,000 does this at any dial (15,225 pairs, every
   setting checked exactly).</p>
-  <img class="chart" src="lab/e1_dial_map_17_19_97.png" alt="Heatmap of joint Hit counts over the dials of planes 19 and 97, with the two-state settings circled">
+  <img class="chart" src="lab-charts/e1_dial_map_17_19_97.png" alt="Heatmap of joint Hit counts over the dials of planes 19 and 97, with the two-state settings circled">
   <table>
     <tr><th>Roster</th><th>Dials</th><th>Period</th><th>Joint ticks</th></tr>
     <tr><td>17, 19, 97</td><td>0, 0, 12</td><td class="n">288</td><td class="n">96, 240</td></tr>
@@ -68,7 +68,7 @@
   recorded 11-plane cores have only 2 joint ticks at zero dials, far below the estimate. Their dial landscapes show
   why this is ordinary: a few settings carry most of the Hits, and for the 7-based core 60% of settings close the lock
   completely.</p>
-  <img class="chart" src="lab/e1_core_dial_landscapes.png" alt="Histograms of joint Hit counts over 300 random dial settings for each of the three 11-plane cores">
+  <img class="chart" src="lab-charts/e1_core_dial_landscapes.png" alt="Histograms of joint Hit counts over 300 random dial settings for each of the three 11-plane cores">
 
   <h2>3. Why 3 <span class="tag">proved</span></h2>
   <p>Turning a plane half a period sends r to p − r. The two readings p + r and 2p − r add up to 3p, so 3 divides
@@ -76,14 +76,14 @@
   That symmetry is why a Hit roster can never have exactly one state (Theorem 2). The theorem holds for any base, any
   even period, any dials and either direction (20,000 random rosters, no exception), and fails exactly where the proof
   says it should.</p>
-  <img class="chart" src="lab/e2_why_three.png" alt="Bar chart: share of planes whose Hit set survives the half-turn, 100% only for modulus 3">
+  <img class="chart" src="lab-charts/e2_why_three.png" alt="Bar chart: share of planes whose Hit set survives the half-turn, 100% only for modulus 3">
 
   <h2>4. Noise through a deterministic process <span class="tag">proved</span></h2>
   <p>Thomas's idea: use one cycle's statistical deviations as a deterministic probe of another. The probe turns out to
   be <strong>exactly silent at every lag</strong> whenever the two periods carry different powers of 2 (648 of 648
   pairs), and never silent when they match (298 of 298). Midy's half-turn makes the digit deviations cancel. With
   matching powers, the probe picks up somewhat more than shuffled controls (exploratory).</p>
-  <img class="chart" src="lab/e6_noise_probe.png" alt="Two line charts: the probe 17 to 97 is zero at every lag; the probe 113 to 337 is not">
+  <img class="chart" src="lab-charts/e6_noise_probe.png" alt="Two line charts: the probe 17 to 97 is zero at every lag; the probe 113 to 337 is not">
 
   <h2>5. Same prime, other base: a gear <span class="tag">proved</span></h2>
   <p>Changing the base never changes <em>which</em> remainders Hit. It only changes the order in which the wheel
@@ -95,14 +95,14 @@
   in about a millisecond without walking the cycle. The synchronized lock (every plane Hits at once, all dials at zero)
   is opened exactly by the Chinese remainder theorem with 29 plane evaluations, and every answer is re-checked
   directly. Blind search needs about 3<sup>k</sup> tries: 11,275 at 8 planes.</p>
-  <img class="chart" src="lab/e4_lock_solving.png" alt="Log chart: CRT needs a few evaluations per plane while blind search grows like 3 to the k">
+  <img class="chart" src="lab-charts/e4_lock_solving.png" alt="Log chart: CRT needs a few evaluations per plane while blind search grows like 3 to the k">
 
   <h2>7. Quantum stage <span class="tag">simulation only</span></h2>
   <p>A gate-level quantum Fourier transform on the joint-Hit state matches the classical transform to 1e-16. Simulated
   amplitude estimation reaches a given accuracy with about the square root of the queries Monte Carlo needs. That is a
   theoretical count; no hardware was used and no speedup is claimed. The lab provides the exact classical baseline that
   a later hardware stage would have to beat.</p>
-  <img class="chart" src="lab/e8_qae_vs_mc.png" alt="Log-log chart of estimation error against queries for amplitude estimation and Monte Carlo">
+  <img class="chart" src="lab-charts/e8_qae_vs_mc.png" alt="Log-log chart of estimation error against queries for amplitude estimation and Monte Carlo">
 
   <h2>What is not claimed</h2>
   <p>Ranges are finite. "No two-state pair" is verified below 3,000, not proved. The classical pieces are credited as
