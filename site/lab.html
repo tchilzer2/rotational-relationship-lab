@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotational Relationship Lab · Chilzer</title>
+<meta name="description" content="Mapping relationships between deterministic prime cycles: dial landscapes, the role of 3, deterministic noise, gears and astronomical periods. Reproducible, with predictions stated in advance.">
+<style>
+  :root { --bg:#ffffff; --ink:#191919; --ink2:#5c5c5c; --line:#e3e3e3; --accent:#257de0; --card:#f7f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --ink:#efefef; --ink2:#a6a6a6; --line:#2c2c2c; --accent:#338ced; --card:#1c1c1c; } img.chart { background:#fff; border-radius:6px; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 .4rem; }
+  h2 { font-size:1.25rem; margin:2.6rem 0 .5rem; padding-top:1rem; border-top:1px solid var(--line); }
+  .sub { color:var(--ink2); margin:0 0 1.5rem; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:600; letter-spacing:.02em; padding:.1rem .5rem; border-radius:99px; border:1px solid var(--line); color:var(--ink2); margin-left:.4rem; vertical-align:middle; }
+  .links a { color:var(--accent); margin-right:1rem; font-weight:600; text-decoration:none; }
+  .links a:hover { text-decoration:underline; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; }
+  img.chart { width:100%; height:auto; margin:.8rem 0; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; margin:.6rem 0; }
+  th, td { text-align:left; padding:.35rem .5rem; border-bottom:1px solid var(--line); }
+  th { color:var(--ink2); font-weight:600; }
+  td.n { font-variant-numeric:tabular-nums; }
+  code { font-size:.9em; }
+  footer { margin-top:3rem; color:var(--ink2); font-size:.85rem; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="https://chilzer.com">chilzer.com</a> / lab</p>
+  <h1>Rotational Relationship Lab</h1>
+  <p class="sub">Thomas Michael Chilzer Jr. · December 2026 · research code and findings, not peer reviewed</p>
+  <p class="links">
+    <a href="https://github.com/tchilzer2/rotational-relationship-lab">Code &amp; proofs (GitHub)</a>
+    <a href="https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab">Data (Hugging Face)</a>
+    <a href="https://github.com/tchilzer2/full-reptend-node-constraints">Earlier work</a>
+  </p>
+
+  <div class="box">
+    <p style="margin-top:0">Each prime p gives a deterministic cycle, a <strong>plane</strong>: the remainders
+    r(t) = 10<sup>t</sup> mod p of long division of 1/p. A <strong>Hit</strong> is a tick where 3 divides p + r.
+    Each plane has a <strong>dial</strong> (its starting position). Turning the dials of several planes is a
+    combination lock: at which settings do all planes Hit together?</p>
+    <p style="margin-bottom:0">The lab answers such questions from the generating arithmetic, so no digits are ever
+    listed, even for 1024-bit primes. Every prediction was written down before the runs. Every number is reproduced by
+    one command: <code>python run_all.py</code>.</p>
+  </div>
+
+  <h2>1. Turning the dials saves a plane <span class="tag">exact, in range</span></h2>
+  <p>With every dial at zero, the smallest two-state roster found earlier has 4 planes. With dials, <strong>three
+  planes suffice</strong>. For (17, 19, 97) at dials (0, 0, 12), all three Hit at exactly two ticks, 96 and 240, of the
+  joint period 288. <strong>No pair</strong> of planes below 3,000 does this at any dial (15,225 pairs, every
+  setting checked exactly).</p>
+  <img class="chart" src="lab/e1_dial_map_17_19_97.png" alt="Heatmap of joint Hit counts over the dials of planes 19 and 97, with the two-state settings circled">
+  <table>
+    <tr><th>Roster</th><th>Dials</th><th>Period</th><th>Joint ticks</th></tr>
+    <tr><td>17, 19, 97</td><td>0, 0, 12</td><td class="n">288</td><td class="n">96, 240</td></tr>
+    <tr><td>19, 109, 181</td><td>0, 3, 4</td><td class="n">540</td><td class="n">47, 317</td></tr>
+    <tr><td>61, 109, 181</td><td>0, 5, 50</td><td class="n">540</td><td class="n">99, 369</td></tr>
+    <tr><td>97, 193, 257</td><td>0, 25, 1</td><td class="n">768</td><td class="n">355, 739</td></tr>
+  </table>
+
+  <h2>2. The "independence estimate" is the dial average <span class="tag">proved</span></h2>
+  <p>Averaged over every dial setting, the joint Hit count equals the independence estimate exactly. The three
+  recorded 11-plane cores have only 2 joint ticks at zero dials, far below the estimate. Their dial landscapes show
+  why this is ordinary: a few settings carry most of the Hits, and for the 7-based core 60% of settings close the lock
+  completely.</p>
+  <img class="chart" src="lab/e1_core_dial_landscapes.png" alt="Histograms of joint Hit counts over 300 random dial settings for each of the three 11-plane cores">
+
+  <h2>3. Why 3 <span class="tag">proved</span></h2>
+  <p>Turning a plane half a period sends r to p − r. The two readings p + r and 2p − r add up to 3p, so 3 divides
+  both or neither. Among Hit moduli 2 to 12, <strong>only 3</strong> keeps every plane's Hits under this half-turn.
+  That symmetry is why a Hit roster can never have exactly one state (Theorem 2). The theorem holds for any base, any
+  even period, any dials and either direction (20,000 random rosters, no exception), and fails exactly where the proof
+  says it should.</p>
+  <img class="chart" src="lab/e2_why_three.png" alt="Bar chart: share of planes whose Hit set survives the half-turn, 100% only for modulus 3">
+
+  <h2>4. Noise through a deterministic process <span class="tag">proved</span></h2>
+  <p>Thomas's idea: use one cycle's statistical deviations as a deterministic probe of another. The probe turns out to
+  be <strong>exactly silent at every lag</strong> whenever the two periods carry different powers of 2 (648 of 648
+  pairs), and never silent when they match (298 of 298). Midy's half-turn makes the digit deviations cancel. With
+  matching powers, the probe picks up somewhat more than shuffled controls (exploratory).</p>
+  <img class="chart" src="lab/e6_noise_probe.png" alt="Two line charts: the probe 17 to 97 is zero at every lag; the probe 113 to 337 is not">
+
+  <h2>5. Same prime, other base: a gear <span class="tag">proved</span></h2>
+  <p>Changing the base never changes <em>which</em> remainders Hit. It only changes the order in which the wheel
+  shows them. Plane (p, b<sub>2</sub>) is plane (p, b<sub>1</sub>) read k times faster, where
+  b<sub>2</sub> = b<sub>1</sub><sup>k</sup>. Base 100 is base 10 at gear 2.</p>
+
+  <h2>6. Astronomical periods <span class="tag">exact, verified</span></h2>
+  <p>Twelve planes built on 1024-bit primes have a joint period 3,693 digits long. Any digit, at any position, is read
+  in about a millisecond without walking the cycle. The synchronized lock (every plane Hits at once, all dials at zero)
+  is opened exactly by the Chinese remainder theorem with 29 plane evaluations, and every answer is re-checked
+  directly. Blind search needs about 3<sup>k</sup> tries: 11,275 at 8 planes.</p>
+  <img class="chart" src="lab/e4_lock_solving.png" alt="Log chart: CRT needs a few evaluations per plane while blind search grows like 3 to the k">
+
+  <h2>7. Quantum stage <span class="tag">simulation only</span></h2>
+  <p>A gate-level quantum Fourier transform on the joint-Hit state matches the classical transform to 1e-16. Simulated
+  amplitude estimation reaches a given accuracy with about the square root of the queries Monte Carlo needs. That is a
+  theoretical count; no hardware was used and no speedup is claimed. The lab provides the exact classical baseline that
+  a later hardware stage would have to beat.</p>
+  <img class="chart" src="lab/e8_qae_vs_mc.png" alt="Log-log chart of estimation error against queries for amplitude estimation and Monte Carlo">
+
+  <h2>What is not claimed</h2>
+  <p>Ranges are finite. "No two-state pair" is verified below 3,000, not proved. The classical pieces are credited as
+  classical: Midy's theorem, the Chinese remainder theorem, primitive roots, amplitude estimation. Full statements,
+  proofs and limits are in <a href="https://github.com/tchilzer2/rotational-relationship-lab/blob/main/RESULTS.md">RESULTS.md</a>.</p>
+
+  <footer>Research direction, planes, Hits, the combination-lock and deterministic-noise ideas: Thomas Michael Chilzer Jr.
+  Code, experiments and this page were prepared with Anthropic's Claude. Text CC BY 4.0, code MIT.</footer>
+</main>
+</body>
+</html>

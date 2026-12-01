@@ -1,0 +1,429 @@
+{
+ "experiment": "E2_why_three",
+ "script": "e2_why_three.py",
+ "script_sha256": "7cac5cf3a0598fc2e6d74177d3566f9dacb3ce08b3050db8d8938b1e8f5ef10a",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "runtime_seconds": 49.21,
+ "params": {
+  "trials": 20000,
+  "prime_bound": 400,
+  "bases": "2..20"
+ },
+ "verdicts": {
+  "E2a_only_h3_half_turn_invariant": "PASS",
+  "E2b_theorem2_any_base_even_order_dials_directions": "PASS",
+  "E2b_class_flip_exactly_on_max_v2_planes": "PASS",
+  "E2c_single_state_exists_all_odd_orders": "PASS",
+  "E2d_single_state_exists_for_other_h": {
+   "2": "FOUND",
+   "4": "FOUND",
+   "5": "FOUND",
+   "6": "FOUND",
+   "7": "FOUND",
+   "9": "FOUND"
+  }
+ },
+ "invariance_by_h": {
+  "2": {
+   "planes_tested": 872,
+   "invariant": 0,
+   "share": 0.0
+  },
+  "3": {
+   "planes_tested": 872,
+   "invariant": 872,
+   "share": 1.0
+  },
+  "4": {
+   "planes_tested": 872,
+   "invariant": 20,
+   "share": 0.022935779816513763
+  },
+  "5": {
+   "planes_tested": 860,
+   "invariant": 15,
+   "share": 0.01744186046511628
+  },
+  "6": {
+   "planes_tested": 860,
+   "invariant": 20,
+   "share": 0.023255813953488372
+  },
+  "7": {
+   "planes_tested": 851,
+   "invariant": 20,
+   "share": 0.023501762632197415
+  },
+  "8": {
+   "planes_tested": 851,
+   "invariant": 41,
+   "share": 0.0481786133960047
+  },
+  "9": {
+   "planes_tested": 851,
+   "invariant": 30,
+   "share": 0.03525264394829612
+  },
+  "10": {
+   "planes_tested": 851,
+   "invariant": 38,
+   "share": 0.04465334900117509
+  },
+  "11": {
+   "planes_tested": 842,
+   "invariant": 32,
+   "share": 0.03800475059382423
+  },
+  "12": {
+   "planes_tested": 842,
+   "invariant": 58,
+   "share": 0.0688836104513064
+  }
+ },
+ "theorem2": {
+  "rosters_tested": 20000,
+  "nonempty": 18558,
+  "rosters_with_non_full_reptend_plane": 14170,
+  "counterexamples": []
+ },
+ "single_state_odd_single_planes": [
+  [
+   7,
+   2,
+   3
+  ],
+  [
+   7,
+   4,
+   3
+  ],
+  [
+   7,
+   9,
+   3
+  ],
+  [
+   7,
+   11,
+   3
+  ],
+  [
+   7,
+   16,
+   3
+  ],
+  [
+   7,
+   18,
+   3
+  ],
+  [
+   19,
+   7,
+   3
+  ],
+  [
+   19,
+   11,
+   3
+  ],
+  [
+   31,
+   5,
+   3
+  ],
+  [
+   37,
+   7,
+   9
+  ],
+  [
+   37,
+   9,
+   9
+  ],
+  [
+   37,
+   10,
+   3
+  ],
+  [
+   37,
+   12,
+   9
+  ],
+  [
+   37,
+   16,
+   9
+  ],
+  [
+   61,
+   9,
+   5
+  ],
+  [
+   61,
+   13,
+   3
+  ],
+  [
+   61,
+   20,
+   5
+  ],
+  [
+   73,
+   8,
+   3
+  ],
+  [
+   109,
+   16,
+   9
+  ],
+  [
+   127,
+   19,
+   3
+  ],
+  [
+   211,
+   14,
+   3
+  ],
+  [
+   251,
+   20,
+   5
+  ],
+  [
+   271,
+   9,
+   15
+  ],
+  [
+   307,
+   17,
+   3
+  ],
+  [
+   337,
+   8,
+   7
+  ]
+ ],
+ "single_state_odd_rosters": [
+  [
+   [
+    73,
+    4,
+    4
+   ],
+   [
+    7,
+    11,
+    2
+   ]
+  ],
+  [
+   [
+    19,
+    9,
+    5
+   ],
+   [
+    109,
+    3,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    2,
+    0
+   ],
+   [
+    251,
+    20,
+    1
+   ]
+  ],
+  [
+   [
+    61,
+    20,
+    3
+   ],
+   [
+    31,
+    20,
+    7
+   ]
+  ],
+  [
+   [
+    37,
+    10,
+    2
+   ],
+   [
+    337,
+    16,
+    12
+   ]
+  ],
+  [
+   [
+    397,
+    14,
+    3
+   ],
+   [
+    151,
+    2,
+    1
+   ],
+   [
+    31,
+    4,
+    1
+   ]
+  ],
+  [
+   [
+    331,
+    4,
+    2
+   ],
+   [
+    37,
+    16,
+    2
+   ]
+  ],
+  [
+   [
+    157,
+    19,
+    29
+   ],
+   [
+    157,
+    17,
+    31
+   ],
+   [
+    127,
+    19,
+    0
+   ]
+  ],
+  [
+   [
+    79,
+    5,
+    17
+   ],
+   [
+    79,
+    9,
+    12
+   ]
+  ],
+  [
+   [
+    103,
+    15,
+    21
+   ],
+   [
+    103,
+    8,
+    16
+   ]
+  ]
+ ],
+ "single_state_other_h": {
+  "2": [
+   [
+    "single plane",
+    11,
+    10
+   ]
+  ],
+  "4": [
+   [
+    "single plane",
+    11,
+    10
+   ],
+   [
+    "single plane",
+    13,
+    10
+   ],
+   [
+    "single plane",
+    101,
+    10
+   ]
+  ],
+  "5": [
+   [
+    "single plane",
+    7,
+    10
+   ],
+   [
+    "single plane",
+    13,
+    10
+   ]
+  ],
+  "6": [
+   [
+    "single plane",
+    7,
+    10
+   ],
+   [
+    "single plane",
+    11,
+    10
+   ]
+  ],
+  "7": [
+   [
+    "single plane",
+    11,
+    10
+   ],
+   [
+    "single plane",
+    13,
+    10
+   ],
+   [
+    "single plane",
+    73,
+    10
+   ]
+  ],
+  "9": [
+   [
+    "single plane",
+    7,
+    10
+   ],
+   [
+    "single plane",
+    241,
+    10
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+---
+license: cc-by-4.0
+pretty_name: Rotational Relationship Lab
+tags:
+- number-theory
+- mathematics
+- full-reptend-primes
+- reproducibility
+size_categories:
+- n<1K
+---
+
+# Rotational Relationship Lab: results
+
+Machine-readable results and charts from the
+[Rotational Relationship Lab](https://github.com/tchilzer2/rotational-relationship-lab). The lab maps relationships
+between deterministic cycles: reciprocal orbits r(t) = b^(t+dial) mod p of primes ("planes"), with Hits defined as
+3 | p + r, as in the earlier work
+[full-reptend-node-constraints](https://github.com/tchilzer2/full-reptend-node-constraints)
+(DOI 10.5281/zenodo.24639104).
+
+Each `results/E*.json` holds the script name and SHA-256 hash, the Python and NumPy versions, the parameters, the
+PASS/FAIL verdict for each prediction in `PREDICTIONS.md`, and the raw numbers. To reproduce, clone the GitHub
+repository and run `python run_all.py`.
+
+Headline findings (details, proofs and limits in `RESULTS.md`):
+
+1. With dials (offsets), 3 planes can form a two-state lock, e.g. (17, 19, 97) at dials (0, 0, 12). At zero dials the
+   smallest found is 4 planes. No pair below 3,000 is two-state at any dial.
+2. The independence estimate T·∏(h/m) is exactly the average of the joint count over all dial settings.
+3. Only the Hit modulus 3 makes Hit sets invariant under the half-turn. Theorem 2 extends to any base, any even
+   period, any dials and either direction.
+4. A deterministic digit-noise probe between two planes is exactly zero at every lag when their periods have
+   different 2-adic valuations.
+5. Same prime with different bases = one wheel at a different gear ratio.
+6. 1024-bit planes: direct addressing in well under a millisecond, and the synchronized lock is solved exactly by CRT.
+7. Quantum stage is simulation only; no advantage is claimed.
+
+Author: Thomas Michael Chilzer Jr. Code and documents prepared with Anthropic's Claude; see the repository's AI
+assistance note.

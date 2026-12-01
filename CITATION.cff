@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this lab or its results, please cite it."
+title: "Rotational Relationship Lab: mapping relationships between deterministic prime cycles"
+authors:
+  - family-names: Chilzer
+    given-names: Thomas Michael
+    name-suffix: Jr.
+date-released: 2026-12-01
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/tchilzer2/rotational-relationship-lab"
+references:
+  - type: software
+    title: "Full-reptend prime planes and two-state node constraints"
+    doi: 10.5281/zenodo.24639104

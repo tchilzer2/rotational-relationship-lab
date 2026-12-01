@@ -1,0 +1,152 @@
+{
+ "experiment": "E8_quantum_stage",
+ "script": "e8_quantum_stage.py",
+ "script_sha256": "af6df388c9803d4a0b409133fd87249f41fbcd4ebff597d83c6258ccd53bc42c",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "runtime_seconds": 0.2,
+ "verdicts": {
+  "E8_qft_circuit_equals_classical_dft": "PASS"
+ },
+ "roster": [
+  7,
+  19,
+  23
+ ],
+ "T": 198,
+ "joint_ticks": [
+  11,
+  38,
+  44,
+  56,
+  65,
+  71,
+  89,
+  98,
+  110,
+  137,
+  143,
+  155,
+  164,
+  170,
+  188,
+  197
+ ],
+ "qubits": 10,
+ "gates": 60,
+ "qft_max_abs_prob_error": 1.5265566588595902e-16,
+ "qft_top_outcomes": [
+  0,
+  683,
+  341,
+  869,
+  155,
+  838,
+  186,
+  455
+ ],
+ "qft_top_probabilities": [
+  0.07910156249999985,
+  0.055039237878127464,
+  0.055039237878127464,
+  0.03461812424678331,
+  0.03461812424678329,
+  0.033268188510137374,
+  0.033268188510137374,
+  0.018569767653878813
+ ],
+ "expected_peak_spacing": 5.171717171717172,
+ "a_true": 0.08080808080808081,
+ "qae": [
+  {
+   "eval_qubits": 3,
+   "oracle_calls": 7,
+   "error_90pct": 0.08080808080808081
+  },
+  {
+   "eval_qubits": 4,
+   "oracle_calls": 15,
+   "error_90pct": 0.22785020300937425
+  },
+  {
+   "eval_qubits": 5,
+   "oracle_calls": 31,
+   "error_90pct": 0.003457113040646581
+  },
+  {
+   "eval_qubits": 6,
+   "oracle_calls": 63,
+   "error_90pct": 0.003457113040646581
+  },
+  {
+   "eval_qubits": 7,
+   "oracle_calls": 127,
+   "error_90pct": 0.017588153451596686
+  },
+  {
+   "eval_qubits": 8,
+   "oracle_calls": 255,
+   "error_90pct": 0.010399512616127343
+  },
+  {
+   "eval_qubits": 9,
+   "oracle_calls": 511,
+   "error_90pct": 7.956641450031221e-05
+  },
+  {
+   "eval_qubits": 10,
+   "oracle_calls": 1023,
+   "error_90pct": 7.956641450031221e-05
+  },
+  {
+   "eval_qubits": 11,
+   "oracle_calls": 2047,
+   "error_90pct": 7.956641450031221e-05
+  },
+  {
+   "eval_qubits": 12,
+   "oracle_calls": 4095,
+   "error_90pct": 0.000338199343237075
+  }
+ ],
+ "monte_carlo": [
+  {
+   "samples": 8,
+   "error_90pct": 0.16919191919191917
+  },
+  {
+   "samples": 32,
+   "error_90pct": 0.08080808080808081
+  },
+  {
+   "samples": 128,
+   "error_90pct": 0.041745580808080815
+  },
+  {
+   "samples": 512,
+   "error_90pct": 0.020261205808080815
+  },
+  {
+   "samples": 2048,
+   "error_90pct": 0.010007299558080815
+  },
+  {
+   "samples": 8192,
+   "error_90pct": 0.005007348879419185
+  },
+  {
+   "samples": 32768,
+   "error_90pct": 0.002443872316919185
+  },
+  {
+   "samples": 131072,
+   "error_90pct": 0.001238427980981685
+  },
+  {
+   "samples": 524288,
+   "error_90pct": 0.0006319701069533167
+  }
+ ],
+ "note": "Simulation of ideal circuits. Query counts are theoretical; state preparation and the oracle's own cost are not included, and classical exact CRT counting already gives N without sampling."
+}
