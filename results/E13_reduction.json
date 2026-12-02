@@ -1,0 +1,95 @@
+{
+ "experiment": "E13_reduction",
+ "script": "e13_reduction.py",
+ "script_sha256": "80d4c870d50258cbf4ec8b779bb628d34c413869d9007761d4da0ae1cc9804f7",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 126.56,
+ "params": {
+  "rosters": 2000,
+  "seed": 20261203
+ },
+ "verdicts": {
+  "E13a_reduction_exact": "PASS",
+  "E13b_speedup_at_least_100x": "FAIL"
+ },
+ "checked": 2000,
+ "brute_force": 1824,
+ "crt": 176,
+ "max_S": 63936,
+ "roster_kinds": {
+  "mixed_base": 1573,
+  "reverse": 1615,
+  "non_full_reptend": 1793
+ },
+ "mismatches": [],
+ "cores": {
+  "7core": {
+   "S": 169344,
+   "s": [
+    6,
+    18,
+    108,
+    16,
+    28,
+    12,
+    96,
+    378,
+    3136,
+    7056,
+    1152
+   ],
+   "T_digits": 6,
+   "agree": true,
+   "reduced_seconds": 0.014695619999838528,
+   "crt_seconds": 0.0005188399998587556,
+   "speedup": 0.03530575776077882,
+   "zero_dial_N": 2
+  },
+  "17core": {
+   "S": 10886400,
+   "s": [
+    16,
+    112,
+    336,
+    192,
+    2016,
+    256,
+    432,
+    540,
+    1296,
+    486,
+    4050
+   ],
+   "T_digits": 8,
+   "agree": true,
+   "reduced_seconds": 0.99415597999905,
+   "crt_seconds": 0.0010508599996683187,
+   "speedup": 0.0010570373470663254,
+   "zero_dial_N": 2
+  },
+  "23core": {
+   "S": 1015740,
+   "s": [
+    22,
+    228,
+    570,
+    180,
+    2970,
+    11286,
+    1620,
+    1782,
+    30780,
+    26730,
+    46170
+   ],
+   "T_digits": 7,
+   "agree": true,
+   "reduced_seconds": 0.07933393999992404,
+   "crt_seconds": 0.009930879999592435,
+   "speedup": 0.12517820241377076,
+   "zero_dial_N": 2
+  }
+ }
+}

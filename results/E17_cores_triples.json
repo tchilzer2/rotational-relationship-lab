@@ -1,0 +1,444 @@
+{
+ "experiment": "E17_cores_triples",
+ "script": "e17_cores_triples.py",
+ "script_sha256": "acd0aefb7053d3fb58e9b60e9d332a1a54c365a046c8ff5f817bd346ac98f06e",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 97.83,
+ "params": {
+  "samples": 100000,
+  "triple_bound": 1000
+ },
+ "verdicts": {
+  "E17a_exact_mean_and_cv_pattern": "PASS"
+ },
+ "cores": {
+  "7core": {
+   "T": 846720,
+   "exact_mean": 5.764991181657848,
+   "exact_sd": 14.762390474757053,
+   "exact_cv": 2.5606961068259273,
+   "samples": 99996,
+   "sample_mean": 5.8240529621184844,
+   "share_zero": 0.672886915476619,
+   "share_zero_locally_obstructed": 0.5610528193086229,
+   "zero_dial_percentile_at_or_below": 0.7096083843353734,
+   "median": 0.0
+  },
+  "17core": {
+   "T": 10886400,
+   "exact_mean": 70.92013888888889,
+   "exact_sd": 88.59233440791263,
+   "exact_cv": 1.249184445996516,
+   "samples": 99996,
+   "sample_mean": 70.39715588623545,
+   "share_zero": 0.24343973758950357,
+   "share_zero_locally_obstructed": 0.0,
+   "zero_dial_percentile_at_or_below": 0.24633985359414376,
+   "median": 40.0
+  },
+  "23core": {
+   "T": 1015740,
+   "exact_mean": 6.255144032921811,
+   "exact_sd": 4.390943068875834,
+   "exact_cv": 0.7019731353531761,
+   "samples": 19992,
+   "sample_mean": 6.221788715486195,
+   "share_zero": 0.08898559423769507,
+   "share_zero_locally_obstructed": 0.0,
+   "zero_dial_percentile_at_or_below": 0.25255102040816324,
+   "median": 6.0
+  }
+ },
+ "triples": {
+  "bound": 1000,
+  "count": 32509,
+  "pruned_exactly": 30924,
+  "two_state": 17,
+  "examples": [
+   {
+    "triple": [
+     17,
+     19,
+     97
+    ],
+    "dials": [
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "triple": [
+     17,
+     29,
+     113
+    ],
+    "dials": [
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "triple": [
+     17,
+     97,
+     193
+    ],
+    "dials": [
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "triple": [
+     17,
+     97,
+     433
+    ],
+    "dials": [
+     0,
+     4,
+     3
+    ]
+   },
+   {
+    "triple": [
+     17,
+     97,
+     577
+    ],
+    "dials": [
+     0,
+     4,
+     30
+    ]
+   },
+   {
+    "triple": [
+     17,
+     113,
+     337
+    ],
+    "dials": [
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "triple": [
+     19,
+     61,
+     181
+    ],
+    "dials": [
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "triple": [
+     19,
+     97,
+     577
+    ],
+    "dials": [
+     0,
+     1,
+     123
+    ]
+   },
+   {
+    "triple": [
+     19,
+     109,
+     181
+    ],
+    "dials": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "triple": [
+     19,
+     109,
+     379
+    ],
+    "dials": [
+     0,
+     5,
+     7
+    ]
+   },
+   {
+    "triple": [
+     19,
+     109,
+     433
+    ],
+    "dials": [
+     0,
+     5,
+     20
+    ]
+   },
+   {
+    "triple": [
+     19,
+     181,
+     541
+    ],
+    "dials": [
+     0,
+     0,
+     54
+    ]
+   },
+   {
+    "triple": [
+     29,
+     113,
+     337
+    ],
+    "dials": [
+     0,
+     3,
+     8
+    ]
+   },
+   {
+    "triple": [
+     61,
+     109,
+     181
+    ],
+    "dials": [
+     0,
+     5,
+     50
+    ]
+   },
+   {
+    "triple": [
+     61,
+     181,
+     541
+    ],
+    "dials": [
+     0,
+     28,
+     45
+    ]
+   },
+   {
+    "triple": [
+     97,
+     193,
+     257
+    ],
+    "dials": [
+     0,
+     25,
+     1
+    ]
+   },
+   {
+    "triple": [
+     97,
+     193,
+     577
+    ],
+    "dials": [
+     0,
+     4,
+     73
+    ]
+   }
+  ]
+ },
+ "extensions": [
+  {
+   "triple": [
+    17,
+    19,
+    97
+   ],
+   "dials": [
+    0,
+    0,
+    12
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    29,
+    61,
+    109,
+    113,
+    181,
+    193,
+    257,
+    337,
+    433,
+    541,
+    577
+   ],
+   "count": 12,
+   "tried": 57
+  },
+  {
+   "triple": [
+    17,
+    29,
+    113
+   ],
+   "dials": [
+    0,
+    0,
+    5
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    97,
+    337,
+    953
+   ],
+   "count": 4,
+   "tried": 57
+  },
+  {
+   "triple": [
+    17,
+    97,
+    193
+   ],
+   "dials": [
+    0,
+    0,
+    4
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    19,
+    29,
+    61,
+    109,
+    113,
+    257,
+    337,
+    433,
+    577
+   ],
+   "count": 10,
+   "tried": 57
+  },
+  {
+   "triple": [
+    19,
+    61,
+    181
+   ],
+   "dials": [
+    0,
+    0,
+    9
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    17,
+    29,
+    97,
+    109,
+    433,
+    541,
+    811
+   ],
+   "count": 8,
+   "tried": 57
+  },
+  {
+   "triple": [
+    19,
+    109,
+    181
+   ],
+   "dials": [
+    0,
+    3,
+    4
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    17,
+    29,
+    61,
+    97,
+    379,
+    433,
+    487,
+    541,
+    811
+   ],
+   "count": 10,
+   "tried": 57
+  },
+  {
+   "triple": [
+    61,
+    109,
+    181
+   ],
+   "dials": [
+    0,
+    5,
+    50
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    17,
+    19,
+    29,
+    97,
+    379,
+    433,
+    487,
+    541,
+    811
+   ],
+   "count": 10,
+   "tried": 57
+  },
+  {
+   "triple": [
+    97,
+    193,
+    257
+   ],
+   "dials": [
+    0,
+    25,
+    1
+   ],
+   "fourth_planes_keeping_two_states": [
+    7,
+    17,
+    19,
+    29,
+    61,
+    109,
+    113,
+    337,
+    433,
+    577
+   ],
+   "count": 10,
+   "tried": 57
+  }
+ ]
+}

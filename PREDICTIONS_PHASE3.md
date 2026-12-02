@@ -23,3 +23,12 @@ published) and checked that ord_257(10) = 256 and ord_65537(10) = 65536.
 | E17b | Open, no prediction: share of zero settings explained by one shared prime alone; two-state triples below 1,000; does each of the four known two-state triples extend to a two-state 4-plane roster with some fourth plane and dial? | (Exploratory.) |
 | E18a | For base-10 full-reptend p, the difference between Hits at even and odd ticks, δ(p), is an exact integer combination of h(−p) and h(−3p) (or h(−12p), whichever discriminant is fundamental). The coefficients depend only on p mod 24. They are fitted on p < 50,000 and must hold for every p from 50,000 to 100,000. | Any held-out prime breaks the fitted relation, or no relation fits. |
 | E18b | The dial landscape of the twelve 1024-bit planes depends only on the dials mod 2. It is given exactly by the 24 numbers A_i(0), A_i(1), and its relative spread is below 10^-100 (from a Pólya–Vinogradov bound on δ). | A dependence on anything else, or a larger bound. |
+
+## Part 2 (records E19, E20). Written 2026-12-02, after Part 1 ran and before Part 2 ran.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E19a | Planes with identical periods but different (p, b), for example (p, b) and (q, c) with ord_p(b) = ord_q(c) = m, couple more strongly than pairs of different periods with the same gcd: the median CV of the dial landscape is at least 1.5 times that of different-period pairs with the same g (base-10 pairs matched on g). | Ratio below 1.5. |
+| E19b | For identical-period pairs the resonance law reduces to N(d) = m^2 sum_f H_p-hat(f) conj(H_q-hat(f)) e(fd/m) with every even f resonant, and the CV times sqrt(m) is near sqrt(8) as for same-prime gears (within 5%) when the two Hit sets are unrelated. | Off by more than 5%. |
+| E20a | Artin probe: the share of primes up to 10^7 that have 10 as a primitive root is within 0.5% (relative) of Artin's constant 0.3739558. | Outside 0.5%. |
+| E20b | Across all base-10 full-reptend primes up to 10^6, the Hit density is (p-1)/3 + {-1/3 or 2/3}/(p-1) exactly (it depends only on p mod 3), and every digit 0..9 occurs (p-1)/10 times up to a correction below 1 per digit. Exact digit counts: digit d occurs floor(((d+1)p-1)/10) - floor((dp-1)/10) times... (stated simply: each count differs from (p-1)/10 by less than 1). | Any count off by 1 or more. |

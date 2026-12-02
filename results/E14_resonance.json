@@ -1,0 +1,136 @@
+{
+ "experiment": "E14_resonance",
+ "script": "e14_resonance.py",
+ "script_sha256": "47163539de2b07de583b4e351cbf729309990da28428f0d51eccb83f96c18ade",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 2.09,
+ "verdicts": {
+  "E14a_resonance_law": "PASS",
+  "E14b_no_pure_three_way_when_half_periods_coprime": "PASS",
+  "E14c_sqrt8_derivation_matches_B3": "PASS"
+ },
+ "landscapes_tested": 180,
+ "worst_relative_error": 3.789561257387201e-16,
+ "dp_variance_check_worst_relative": 5.902970420160832e-16,
+ "triples": 1771,
+ "coprime_triples": 490,
+ "triples_with_pure_three_way": 452,
+ "pure_three_way_examples": [
+  {
+   "roster": [
+    7,
+    17,
+    61
+   ],
+   "S": 48,
+   "V2": 9.777777777777777,
+   "V3": 0.8888888888888888,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    17,
+    97
+   ],
+   "S": 96,
+   "V2": 4.180555555555555,
+   "V3": 1.4861111111111112,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    17,
+    109
+   ],
+   "S": 432,
+   "V2": 9.999999999999998,
+   "V3": 8.666666666666664,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    17,
+    181
+   ],
+   "S": 144,
+   "V2": 46.00000000000001,
+   "V3": 0.6666666666666664,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    17,
+    193
+   ],
+   "S": 192,
+   "V2": 8.222222222222223,
+   "V3": 2.4444444444444455,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    17,
+    229
+   ],
+   "S": 48,
+   "V2": 18.0,
+   "V3": 12.666666666666664,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    19,
+    61
+   ],
+   "S": 36,
+   "V2": 34.37037037037035,
+   "V3": 1.1851851851851847,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    19,
+    97
+   ],
+   "S": 288,
+   "V2": 91.25925925925924,
+   "V3": 3.8518518518518503,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    19,
+    109
+   ],
+   "S": 108,
+   "V2": 11.950617283950612,
+   "V3": 1.3827160493827155,
+   "coprime_half": false
+  },
+  {
+   "roster": [
+    7,
+    19,
+    181
+   ],
+   "S": 36,
+   "V2": 34.074074074074055,
+   "V3": 4.740740740740738,
+   "coprime_half": false
+  }
+ ],
+ "median_share_three_way": 0.0,
+ "b3_median": 2.8283411279018384,
+ "sqrt8": 2.8284271247461903,
+ "derivation": "For one prime with gears 1 and k, Var = m^2 sum_{f!=0} |H(f)|^2 |H(kf)|^2. Parseval: sum_{f!=0}|H(f)|^2 = rho(1-rho) = 2/9, spread over the m/2 even frequencies (odd ones vanish by the half-turn). If the gear does not align large coefficients, the sum is about (m/2)(4/(9m))^2 = 8/(81m), so Var ~ 8m/81, mean = m/9, and CV ~ sqrt(8/m)."
+}
