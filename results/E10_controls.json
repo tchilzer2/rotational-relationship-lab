@@ -1,0 +1,3060 @@
+{
+ "experiment": "E10_controls",
+ "script": "e10_controls.py",
+ "script_sha256": "1223d7e480028dda45268a84ddfeb9512e091796afdce0c59bd87c45390a9877",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 1.22,
+ "params": {
+  "prime_bound": 700,
+  "shuffles": 200,
+  "seed": 20261202
+ },
+ "verdicts": {
+  "D1_mixed_parity_silence": "PASS",
+  "D2_class_sign_silence": "PASS",
+  "D3_filter_law": "PASS",
+  "D4_class_number": "PASS"
+ },
+ "d1": {
+  "checked": 2488,
+  "other_case": 1296,
+  "other_case_nonzero": 1000
+ },
+ "d2_pairs": 648,
+ "d3_worst_relative_error": 1.1132047381066638e-15,
+ "d4": {
+  "primes": 21,
+  "gcd2_pairs": 171,
+  "h": {
+   "19": 1,
+   "23": 3,
+   "47": 5,
+   "59": 3,
+   "131": 5,
+   "167": 11,
+   "179": 5,
+   "223": 7,
+   "263": 13,
+   "367": 9,
+   "379": 3,
+   "383": 17,
+   "419": 9,
+   "487": 7,
+   "491": 9,
+   "499": 3,
+   "503": 21,
+   "571": 5,
+   "619": 5,
+   "647": 23,
+   "659": 11
+  }
+ },
+ "d5": {
+  "all": {
+   "pairs": 298,
+   "median_pct": 0.7224999999999999,
+   "share_above_95": 0.22818791946308725,
+   "share_below_5": 0.0
+  },
+  "gcd2": {
+   "pairs": 184,
+   "median_pct": 0.775,
+   "share_above_95": 0.34782608695652173,
+   "share_below_5": 0.0
+  },
+  "gcd_above_2": {
+   "pairs": 114,
+   "median_pct": 0.4825,
+   "share_above_95": 0.03508771929824561,
+   "share_below_5": 0.0
+  }
+ },
+ "d6": {
+  "pairs_with_8_or_more_gears": 25,
+  "mean_mid_rank": 0.5588270663956639
+ },
+ "rows": [
+  {
+   "p": 7,
+   "q": 19,
+   "g": 6,
+   "real_max": 254,
+   "pct_midy": 0.63,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 23,
+   "g": 2,
+   "real_max": 726,
+   "pct_midy": 0.92,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 47,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.94,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 59,
+   "g": 2,
+   "real_max": 726,
+   "pct_midy": 0.72,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 131,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.74,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 167,
+   "g": 2,
+   "real_max": 2662,
+   "pct_midy": 1.0,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 179,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.68,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 223,
+   "g": 6,
+   "real_max": 1362,
+   "pct_midy": 0.94,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 263,
+   "g": 2,
+   "real_max": 3146,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 367,
+   "g": 6,
+   "real_max": 1038,
+   "pct_midy": 0.575,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 379,
+   "g": 6,
+   "real_max": 1282,
+   "pct_midy": 0.755,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 383,
+   "g": 2,
+   "real_max": 4114,
+   "pct_midy": 0.965,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 419,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.74,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 487,
+   "g": 6,
+   "real_max": 946,
+   "pct_midy": 0.395,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 491,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.71,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 499,
+   "g": 6,
+   "real_max": 450,
+   "pct_midy": 0.06,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 503,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 571,
+   "g": 6,
+   "real_max": 854,
+   "pct_midy": 0.205,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 619,
+   "g": 6,
+   "real_max": 646,
+   "pct_midy": 0.135,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 7,
+   "q": 647,
+   "g": 2,
+   "real_max": 5566,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 7,
+   "q": 659,
+   "g": 2,
+   "real_max": 2662,
+   "pct_midy": 0.785,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 17,
+   "q": 113,
+   "g": 16,
+   "real_max": 480,
+   "pct_midy": 0.05,
+   "gears": 8,
+   "gear_rank_below": 0.125,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 17,
+   "q": 337,
+   "g": 16,
+   "real_max": 2880,
+   "pct_midy": 1.0,
+   "gears": 8,
+   "gear_rank_below": 0.625,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 17,
+   "q": 433,
+   "g": 16,
+   "real_max": 2680,
+   "pct_midy": 0.97,
+   "gears": 8,
+   "gear_rank_below": 0.625,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 17,
+   "q": 593,
+   "g": 16,
+   "real_max": 1664,
+   "pct_midy": 0.405,
+   "gears": 8,
+   "gear_rank_below": 0.75,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 19,
+   "q": 23,
+   "g": 2,
+   "real_max": 726,
+   "pct_midy": 0.89,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 47,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.96,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 59,
+   "g": 2,
+   "real_max": 726,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 131,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 167,
+   "g": 2,
+   "real_max": 2662,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 179,
+   "g": 2,
+   "real_max": 1210,
+   "pct_midy": 0.755,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 223,
+   "g": 6,
+   "real_max": 2590,
+   "pct_midy": 0.95,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 19,
+   "q": 263,
+   "g": 2,
+   "real_max": 3146,
+   "pct_midy": 0.96,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 367,
+   "g": 6,
+   "real_max": 1454,
+   "pct_midy": 0.355,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 19,
+   "q": 379,
+   "g": 18,
+   "real_max": 1950,
+   "pct_midy": 0.87,
+   "gears": 6,
+   "gear_rank_below": 0.3333333333333333,
+   "gear_rank_tied": 0.16666666666666666
+  },
+  {
+   "p": 19,
+   "q": 383,
+   "g": 2,
+   "real_max": 4114,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 419,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.785,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 487,
+   "g": 18,
+   "real_max": 1390,
+   "pct_midy": 0.25,
+   "gears": 6,
+   "gear_rank_below": 0.16666666666666666,
+   "gear_rank_tied": 0.16666666666666666
+  },
+  {
+   "p": 19,
+   "q": 491,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 499,
+   "g": 6,
+   "real_max": 970,
+   "pct_midy": 0.1,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 19,
+   "q": 503,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 571,
+   "g": 6,
+   "real_max": 2102,
+   "pct_midy": 0.38,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 19,
+   "q": 619,
+   "g": 6,
+   "real_max": 1374,
+   "pct_midy": 0.125,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 19,
+   "q": 647,
+   "g": 2,
+   "real_max": 5566,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 19,
+   "q": 659,
+   "g": 2,
+   "real_max": 2662,
+   "pct_midy": 0.76,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 47,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.95,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 59,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.695,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 131,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.79,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 167,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 179,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.655,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 223,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.785,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 263,
+   "g": 2,
+   "real_max": 9438,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 367,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.79,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 379,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.28,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 383,
+   "g": 2,
+   "real_max": 12342,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 419,
+   "g": 22,
+   "real_max": 2114,
+   "pct_midy": 0.825,
+   "gears": 10,
+   "gear_rank_below": 0.7,
+   "gear_rank_tied": 0.1
+  },
+  {
+   "p": 23,
+   "q": 487,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.6,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 491,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 499,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.29,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 503,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 571,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.4,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 619,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.4,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 647,
+   "g": 2,
+   "real_max": 16698,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 23,
+   "q": 659,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.8,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 29,
+   "q": 61,
+   "g": 4,
+   "real_max": 404,
+   "pct_midy": 0.205,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 109,
+   "g": 4,
+   "real_max": 1616,
+   "pct_midy": 0.925,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 149,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.605,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 181,
+   "g": 4,
+   "real_max": 1616,
+   "pct_midy": 0.76,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 229,
+   "g": 4,
+   "real_max": 1616,
+   "pct_midy": 0.615,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 269,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.325,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 389,
+   "g": 4,
+   "real_max": 2020,
+   "pct_midy": 0.63,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 461,
+   "g": 4,
+   "real_max": 1616,
+   "pct_midy": 0.385,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 509,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.21,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 29,
+   "q": 541,
+   "g": 4,
+   "real_max": 2424,
+   "pct_midy": 0.6,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 47,
+   "q": 59,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.675,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 131,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.76,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 167,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.96,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 179,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.635,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 223,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.815,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 263,
+   "g": 2,
+   "real_max": 15730,
+   "pct_midy": 0.96,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 367,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.775,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 379,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.32,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 383,
+   "g": 2,
+   "real_max": 20570,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 419,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.75,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 487,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.61,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 491,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.72,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 499,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.29,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 503,
+   "g": 2,
+   "real_max": 25410,
+   "pct_midy": 0.975,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 571,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.405,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 619,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.445,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 647,
+   "g": 2,
+   "real_max": 27830,
+   "pct_midy": 0.975,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 47,
+   "q": 659,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.755,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 131,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.72,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 167,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 179,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.65,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 223,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.78,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 263,
+   "g": 2,
+   "real_max": 9438,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 367,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.77,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 379,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.335,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 383,
+   "g": 2,
+   "real_max": 12342,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 419,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.79,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 487,
+   "g": 2,
+   "real_max": 5082,
+   "pct_midy": 0.675,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 491,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.79,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 499,
+   "g": 2,
+   "real_max": 2178,
+   "pct_midy": 0.215,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 503,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 571,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.4,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 619,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.43,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 647,
+   "g": 2,
+   "real_max": 16698,
+   "pct_midy": 0.975,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 59,
+   "q": 659,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.75,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 61,
+   "q": 109,
+   "g": 12,
+   "real_max": 808,
+   "pct_midy": 0.2,
+   "gears": 4,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 61,
+   "q": 149,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.595,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 61,
+   "q": 181,
+   "g": 60,
+   "real_max": 1896,
+   "pct_midy": 0.945,
+   "gears": 16,
+   "gear_rank_below": 0.875,
+   "gear_rank_tied": 0.0625
+  },
+  {
+   "p": 61,
+   "q": 229,
+   "g": 12,
+   "real_max": 1456,
+   "pct_midy": 0.335,
+   "gears": 4,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 61,
+   "q": 269,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.34,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 61,
+   "q": 389,
+   "g": 4,
+   "real_max": 2020,
+   "pct_midy": 0.61,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 61,
+   "q": 461,
+   "g": 20,
+   "real_max": 2340,
+   "pct_midy": 0.16,
+   "gears": 8,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 61,
+   "q": 509,
+   "g": 4,
+   "real_max": 1212,
+   "pct_midy": 0.23,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 61,
+   "q": 541,
+   "g": 60,
+   "real_max": 2560,
+   "pct_midy": 0.595,
+   "gears": 16,
+   "gear_rank_below": 0.375,
+   "gear_rank_tied": 0.0625
+  },
+  {
+   "p": 109,
+   "q": 149,
+   "g": 4,
+   "real_max": 4848,
+   "pct_midy": 0.605,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 109,
+   "q": 181,
+   "g": 36,
+   "real_max": 1940,
+   "pct_midy": 0.335,
+   "gears": 12,
+   "gear_rank_below": 0.16666666666666666,
+   "gear_rank_tied": 0.08333333333333333
+  },
+  {
+   "p": 109,
+   "q": 229,
+   "g": 12,
+   "real_max": 2748,
+   "pct_midy": 0.565,
+   "gears": 4,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 109,
+   "q": 269,
+   "g": 4,
+   "real_max": 4444,
+   "pct_midy": 0.325,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 109,
+   "q": 389,
+   "g": 4,
+   "real_max": 9696,
+   "pct_midy": 0.77,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 109,
+   "q": 461,
+   "g": 4,
+   "real_max": 6464,
+   "pct_midy": 0.37,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 109,
+   "q": 509,
+   "g": 4,
+   "real_max": 4444,
+   "pct_midy": 0.185,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 109,
+   "q": 541,
+   "g": 108,
+   "real_max": 2936,
+   "pct_midy": 0.785,
+   "gears": 36,
+   "gear_rank_below": 0.8055555555555556,
+   "gear_rank_tied": 0.027777777777777776
+  },
+  {
+   "p": 113,
+   "q": 337,
+   "g": 112,
+   "real_max": 2184,
+   "pct_midy": 0.62,
+   "gears": 48,
+   "gear_rank_below": 0.7916666666666666,
+   "gear_rank_tied": 0.020833333333333332
+  },
+  {
+   "p": 113,
+   "q": 433,
+   "g": 16,
+   "real_max": 4448,
+   "pct_midy": 0.93,
+   "gears": 8,
+   "gear_rank_below": 0.125,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 113,
+   "q": 593,
+   "g": 16,
+   "real_max": 2344,
+   "pct_midy": 0.115,
+   "gears": 8,
+   "gear_rank_below": 0.125,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 131,
+   "q": 167,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 179,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.66,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 223,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.81,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 263,
+   "g": 2,
+   "real_max": 15730,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 367,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.835,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 379,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.36,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 383,
+   "g": 2,
+   "real_max": 20570,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 419,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.79,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 487,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.53,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 491,
+   "g": 10,
+   "real_max": 7834,
+   "pct_midy": 0.955,
+   "gears": 4,
+   "gear_rank_below": 0.75,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 131,
+   "q": 499,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.27,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 503,
+   "g": 2,
+   "real_max": 25410,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 571,
+   "g": 10,
+   "real_max": 3794,
+   "pct_midy": 0.26,
+   "gears": 4,
+   "gear_rank_below": 0.75,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 131,
+   "q": 619,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.42,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 647,
+   "g": 2,
+   "real_max": 27830,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 131,
+   "q": 659,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.715,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 149,
+   "q": 181,
+   "g": 4,
+   "real_max": 4848,
+   "pct_midy": 0.75,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 229,
+   "g": 4,
+   "real_max": 4848,
+   "pct_midy": 0.61,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 269,
+   "g": 4,
+   "real_max": 3636,
+   "pct_midy": 0.36,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 389,
+   "g": 4,
+   "real_max": 6060,
+   "pct_midy": 0.605,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 461,
+   "g": 4,
+   "real_max": 4848,
+   "pct_midy": 0.41,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 509,
+   "g": 4,
+   "real_max": 3636,
+   "pct_midy": 0.25,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 149,
+   "q": 541,
+   "g": 4,
+   "real_max": 7272,
+   "pct_midy": 0.715,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 167,
+   "q": 179,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.65,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 223,
+   "g": 2,
+   "real_max": 18634,
+   "pct_midy": 0.8,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 263,
+   "g": 2,
+   "real_max": 34606,
+   "pct_midy": 0.965,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 367,
+   "g": 2,
+   "real_max": 23958,
+   "pct_midy": 0.75,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 379,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.34,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 383,
+   "g": 2,
+   "real_max": 45254,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 419,
+   "g": 2,
+   "real_max": 23958,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 487,
+   "g": 2,
+   "real_max": 18634,
+   "pct_midy": 0.585,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 491,
+   "g": 2,
+   "real_max": 23958,
+   "pct_midy": 0.725,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 499,
+   "g": 166,
+   "real_max": 2670,
+   "pct_midy": 0.495,
+   "gears": 82,
+   "gear_rank_below": 0.5487804878048781,
+   "gear_rank_tied": 0.012195121951219513
+  },
+  {
+   "p": 167,
+   "q": 503,
+   "g": 2,
+   "real_max": 55902,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 571,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.43,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 619,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.425,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 647,
+   "g": 2,
+   "real_max": 61226,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 167,
+   "q": 659,
+   "g": 2,
+   "real_max": 29282,
+   "pct_midy": 0.81,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 223,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.75,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 263,
+   "g": 2,
+   "real_max": 15730,
+   "pct_midy": 0.96,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 367,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.77,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 379,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.36,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 383,
+   "g": 2,
+   "real_max": 20570,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 419,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.81,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 487,
+   "g": 2,
+   "real_max": 8470,
+   "pct_midy": 0.63,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 491,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.675,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 499,
+   "g": 2,
+   "real_max": 3630,
+   "pct_midy": 0.285,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 503,
+   "g": 2,
+   "real_max": 25410,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 571,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.41,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 619,
+   "g": 2,
+   "real_max": 6050,
+   "pct_midy": 0.38,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 647,
+   "g": 2,
+   "real_max": 27830,
+   "pct_midy": 0.955,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 179,
+   "q": 659,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.715,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 181,
+   "q": 229,
+   "g": 12,
+   "real_max": 5012,
+   "pct_midy": 0.6,
+   "gears": 4,
+   "gear_rank_below": 0.75,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 181,
+   "q": 269,
+   "g": 4,
+   "real_max": 6868,
+   "pct_midy": 0.48,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 181,
+   "q": 389,
+   "g": 4,
+   "real_max": 12928,
+   "pct_midy": 0.825,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 181,
+   "q": 461,
+   "g": 20,
+   "real_max": 4768,
+   "pct_midy": 0.37,
+   "gears": 8,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 181,
+   "q": 509,
+   "g": 4,
+   "real_max": 6868,
+   "pct_midy": 0.3,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 181,
+   "q": 541,
+   "g": 180,
+   "real_max": 3184,
+   "pct_midy": 0.765,
+   "gears": 48,
+   "gear_rank_below": 0.6458333333333334,
+   "gear_rank_tied": 0.020833333333333332
+  },
+  {
+   "p": 193,
+   "q": 577,
+   "g": 192,
+   "real_max": 3412,
+   "pct_midy": 0.805,
+   "gears": 64,
+   "gear_rank_below": 0.734375,
+   "gear_rank_tied": 0.015625
+  },
+  {
+   "p": 223,
+   "q": 263,
+   "g": 2,
+   "real_max": 22022,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 367,
+   "g": 6,
+   "real_max": 9450,
+   "pct_midy": 0.265,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 379,
+   "g": 6,
+   "real_max": 19894,
+   "pct_midy": 0.88,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 383,
+   "g": 2,
+   "real_max": 28798,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 419,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.78,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 487,
+   "g": 6,
+   "real_max": 10990,
+   "pct_midy": 0.385,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 491,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.75,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 499,
+   "g": 6,
+   "real_max": 6790,
+   "pct_midy": 0.08,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 503,
+   "g": 2,
+   "real_max": 35574,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 571,
+   "g": 6,
+   "real_max": 16170,
+   "pct_midy": 0.575,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 619,
+   "g": 6,
+   "real_max": 11074,
+   "pct_midy": 0.225,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 223,
+   "q": 647,
+   "g": 2,
+   "real_max": 38962,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 223,
+   "q": 659,
+   "g": 2,
+   "real_max": 18634,
+   "pct_midy": 0.8,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 229,
+   "q": 269,
+   "g": 4,
+   "real_max": 4444,
+   "pct_midy": 0.29,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 229,
+   "q": 389,
+   "g": 4,
+   "real_max": 9696,
+   "pct_midy": 0.71,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 229,
+   "q": 461,
+   "g": 4,
+   "real_max": 6464,
+   "pct_midy": 0.355,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 229,
+   "q": 509,
+   "g": 4,
+   "real_max": 4444,
+   "pct_midy": 0.205,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 229,
+   "q": 541,
+   "g": 12,
+   "real_max": 5656,
+   "pct_midy": 0.53,
+   "gears": 4,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 233,
+   "q": 313,
+   "g": 8,
+   "real_max": 11952,
+   "pct_midy": 0.605,
+   "gears": 4,
+   "gear_rank_below": 0.75,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 263,
+   "q": 367,
+   "g": 2,
+   "real_max": 28314,
+   "pct_midy": 0.735,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 379,
+   "g": 2,
+   "real_max": 9438,
+   "pct_midy": 0.345,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 383,
+   "g": 2,
+   "real_max": 53482,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 419,
+   "g": 2,
+   "real_max": 28314,
+   "pct_midy": 0.815,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 487,
+   "g": 2,
+   "real_max": 22022,
+   "pct_midy": 0.58,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 491,
+   "g": 2,
+   "real_max": 28314,
+   "pct_midy": 0.765,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 499,
+   "g": 2,
+   "real_max": 9438,
+   "pct_midy": 0.275,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 503,
+   "g": 2,
+   "real_max": 66066,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 571,
+   "g": 2,
+   "real_max": 15730,
+   "pct_midy": 0.405,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 619,
+   "g": 2,
+   "real_max": 15730,
+   "pct_midy": 0.365,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 647,
+   "g": 2,
+   "real_max": 72358,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 263,
+   "q": 659,
+   "g": 2,
+   "real_max": 34606,
+   "pct_midy": 0.745,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 269,
+   "q": 389,
+   "g": 4,
+   "real_max": 8888,
+   "pct_midy": 0.815,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 269,
+   "q": 461,
+   "g": 4,
+   "real_max": 7272,
+   "pct_midy": 0.545,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 269,
+   "q": 509,
+   "g": 4,
+   "real_max": 5252,
+   "pct_midy": 0.39,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 269,
+   "q": 541,
+   "g": 4,
+   "real_max": 11312,
+   "pct_midy": 0.8,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 337,
+   "q": 433,
+   "g": 48,
+   "real_max": 6868,
+   "pct_midy": 0.705,
+   "gears": 16,
+   "gear_rank_below": 0.125,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 337,
+   "q": 593,
+   "g": 16,
+   "real_max": 13260,
+   "pct_midy": 0.315,
+   "gears": 8,
+   "gear_rank_below": 0.875,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 367,
+   "q": 379,
+   "g": 6,
+   "real_max": 7274,
+   "pct_midy": 0.64,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 367,
+   "q": 383,
+   "g": 2,
+   "real_max": 37026,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 367,
+   "q": 419,
+   "g": 2,
+   "real_max": 19602,
+   "pct_midy": 0.84,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 367,
+   "q": 487,
+   "g": 6,
+   "real_max": 6538,
+   "pct_midy": 0.485,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 367,
+   "q": 491,
+   "g": 2,
+   "real_max": 19602,
+   "pct_midy": 0.735,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 367,
+   "q": 499,
+   "g": 6,
+   "real_max": 2906,
+   "pct_midy": 0.085,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 367,
+   "q": 503,
+   "g": 2,
+   "real_max": 45738,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 367,
+   "q": 571,
+   "g": 6,
+   "real_max": 5814,
+   "pct_midy": 0.31,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 367,
+   "q": 619,
+   "g": 6,
+   "real_max": 5086,
+   "pct_midy": 0.23,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 367,
+   "q": 647,
+   "g": 2,
+   "real_max": 50094,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 367,
+   "q": 659,
+   "g": 2,
+   "real_max": 23958,
+   "pct_midy": 0.775,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 379,
+   "q": 383,
+   "g": 2,
+   "real_max": 12342,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 379,
+   "q": 419,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.78,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 379,
+   "q": 487,
+   "g": 54,
+   "real_max": 5578,
+   "pct_midy": 0.465,
+   "gears": 18,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.05555555555555555
+  },
+  {
+   "p": 379,
+   "q": 491,
+   "g": 14,
+   "real_max": 8490,
+   "pct_midy": 0.64,
+   "gears": 6,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.16666666666666666
+  },
+  {
+   "p": 379,
+   "q": 499,
+   "g": 6,
+   "real_max": 4370,
+   "pct_midy": 0.075,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 379,
+   "q": 503,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 379,
+   "q": 571,
+   "g": 6,
+   "real_max": 11402,
+   "pct_midy": 0.45,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 379,
+   "q": 619,
+   "g": 6,
+   "real_max": 7762,
+   "pct_midy": 0.2,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 379,
+   "q": 647,
+   "g": 2,
+   "real_max": 16698,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 379,
+   "q": 659,
+   "g": 14,
+   "real_max": 10822,
+   "pct_midy": 0.785,
+   "gears": 6,
+   "gear_rank_below": 0.8333333333333334,
+   "gear_rank_tied": 0.16666666666666666
+  },
+  {
+   "p": 383,
+   "q": 419,
+   "g": 2,
+   "real_max": 37026,
+   "pct_midy": 0.795,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 487,
+   "g": 2,
+   "real_max": 28798,
+   "pct_midy": 0.615,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 491,
+   "g": 2,
+   "real_max": 37026,
+   "pct_midy": 0.7,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 499,
+   "g": 2,
+   "real_max": 12342,
+   "pct_midy": 0.29,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 503,
+   "g": 2,
+   "real_max": 86394,
+   "pct_midy": 0.985,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 571,
+   "g": 2,
+   "real_max": 20570,
+   "pct_midy": 0.47,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 619,
+   "g": 2,
+   "real_max": 20570,
+   "pct_midy": 0.435,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 647,
+   "g": 2,
+   "real_max": 94622,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 383,
+   "q": 659,
+   "g": 2,
+   "real_max": 45254,
+   "pct_midy": 0.8,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 389,
+   "q": 461,
+   "g": 4,
+   "real_max": 12524,
+   "pct_midy": 0.545,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 389,
+   "q": 509,
+   "g": 4,
+   "real_max": 8888,
+   "pct_midy": 0.27,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 389,
+   "q": 541,
+   "g": 4,
+   "real_max": 19796,
+   "pct_midy": 0.795,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 419,
+   "q": 487,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.64,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 419,
+   "q": 491,
+   "g": 2,
+   "real_max": 19602,
+   "pct_midy": 0.73,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 419,
+   "q": 499,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.315,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 419,
+   "q": 503,
+   "g": 2,
+   "real_max": 45738,
+   "pct_midy": 0.975,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 419,
+   "q": 571,
+   "g": 38,
+   "real_max": 8398,
+   "pct_midy": 0.645,
+   "gears": 18,
+   "gear_rank_below": 0.7222222222222222,
+   "gear_rank_tied": 0.05555555555555555
+  },
+  {
+   "p": 419,
+   "q": 619,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.415,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 419,
+   "q": 647,
+   "g": 38,
+   "real_max": 10506,
+   "pct_midy": 0.87,
+   "gears": 18,
+   "gear_rank_below": 0.8333333333333334,
+   "gear_rank_tied": 0.05555555555555555
+  },
+  {
+   "p": 419,
+   "q": 659,
+   "g": 2,
+   "real_max": 23958,
+   "pct_midy": 0.74,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 433,
+   "q": 593,
+   "g": 16,
+   "real_max": 11400,
+   "pct_midy": 0.28,
+   "gears": 8,
+   "gear_rank_below": 0.25,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 461,
+   "q": 509,
+   "g": 4,
+   "real_max": 7272,
+   "pct_midy": 0.325,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 461,
+   "q": 541,
+   "g": 20,
+   "real_max": 8084,
+   "pct_midy": 0.54,
+   "gears": 8,
+   "gear_rank_below": 0.25,
+   "gear_rank_tied": 0.125
+  },
+  {
+   "p": 487,
+   "q": 491,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.73,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 487,
+   "q": 499,
+   "g": 6,
+   "real_max": 3878,
+   "pct_midy": 0.085,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 487,
+   "q": 503,
+   "g": 2,
+   "real_max": 35574,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 487,
+   "q": 571,
+   "g": 6,
+   "real_max": 8162,
+   "pct_midy": 0.515,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 487,
+   "q": 619,
+   "g": 6,
+   "real_max": 5978,
+   "pct_midy": 0.25,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 487,
+   "q": 647,
+   "g": 2,
+   "real_max": 38962,
+   "pct_midy": 0.97,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 487,
+   "q": 659,
+   "g": 2,
+   "real_max": 18634,
+   "pct_midy": 0.755,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 491,
+   "q": 499,
+   "g": 2,
+   "real_max": 6534,
+   "pct_midy": 0.265,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 491,
+   "q": 503,
+   "g": 2,
+   "real_max": 45738,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 491,
+   "q": 571,
+   "g": 10,
+   "real_max": 14538,
+   "pct_midy": 0.37,
+   "gears": 4,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.25
+  },
+  {
+   "p": 491,
+   "q": 619,
+   "g": 2,
+   "real_max": 10890,
+   "pct_midy": 0.38,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 491,
+   "q": 647,
+   "g": 2,
+   "real_max": 50094,
+   "pct_midy": 0.99,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 491,
+   "q": 659,
+   "g": 14,
+   "real_max": 7834,
+   "pct_midy": 0.15,
+   "gears": 6,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.16666666666666666
+  },
+  {
+   "p": 499,
+   "q": 503,
+   "g": 2,
+   "real_max": 15246,
+   "pct_midy": 0.995,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 499,
+   "q": 571,
+   "g": 6,
+   "real_max": 4850,
+   "pct_midy": 0.535,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 499,
+   "q": 619,
+   "g": 6,
+   "real_max": 3394,
+   "pct_midy": 0.27,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 499,
+   "q": 647,
+   "g": 2,
+   "real_max": 16698,
+   "pct_midy": 0.98,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 499,
+   "q": 659,
+   "g": 2,
+   "real_max": 7986,
+   "pct_midy": 0.775,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 503,
+   "q": 571,
+   "g": 2,
+   "real_max": 25410,
+   "pct_midy": 0.465,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 503,
+   "q": 619,
+   "g": 2,
+   "real_max": 25410,
+   "pct_midy": 0.415,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 503,
+   "q": 647,
+   "g": 2,
+   "real_max": 116886,
+   "pct_midy": 0.975,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 503,
+   "q": 659,
+   "g": 2,
+   "real_max": 55902,
+   "pct_midy": 0.76,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 509,
+   "q": 541,
+   "g": 4,
+   "real_max": 11312,
+   "pct_midy": 0.81,
+   "gears": 2,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 571,
+   "q": 619,
+   "g": 6,
+   "real_max": 7598,
+   "pct_midy": 0.24,
+   "gears": 2,
+   "gear_rank_below": 0.5,
+   "gear_rank_tied": 0.5
+  },
+  {
+   "p": 571,
+   "q": 647,
+   "g": 38,
+   "real_max": 9850,
+   "pct_midy": 0.61,
+   "gears": 18,
+   "gear_rank_below": 0.3333333333333333,
+   "gear_rank_tied": 0.05555555555555555
+  },
+  {
+   "p": 571,
+   "q": 659,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.78,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 619,
+   "q": 647,
+   "g": 2,
+   "real_max": 27830,
+   "pct_midy": 1.0,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 619,
+   "q": 659,
+   "g": 2,
+   "real_max": 13310,
+   "pct_midy": 0.775,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  },
+  {
+   "p": 647,
+   "q": 659,
+   "g": 2,
+   "real_max": 61226,
+   "pct_midy": 0.73,
+   "gears": 1,
+   "gear_rank_below": 0.0,
+   "gear_rank_tied": 1.0
+  }
+ ]
+}
