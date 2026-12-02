@@ -1,7 +1,8 @@
 """Run the whole lab: self-checks, every experiment at its published settings, then the charts.
 
     python run_all.py            # full settings (about an hour on 14 cores; the Phase 3 sieve to 10^6 takes ~20 minutes)
-    python run_all.py --quick    # small settings for a fast check (about 1 minute)
+    python run_all.py --quick    # small settings for a fast check (several minutes). Ranges are small, so range-dependent
+                                 # predictions (for example E20a, Artin to 10^7) can fail in this mode.
 
 Requirements: Python 3.10+, numpy, matplotlib, sympy (E4 only). Each experiment writes results/<ID>.json with its
 script hash, versions, parameters, verdicts (PASS/FAIL against PREDICTIONS.md) and the raw numbers.
