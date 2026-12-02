@@ -31,3 +31,15 @@ digit is (10 r_t - r_{t+1})/p, and Girstmair's class-number formula. No Phase 2 
 | D4 | For full-reptend p = 3 mod 4, p > 7, the sum of D over even ticks minus the sum over odd ticks is -22 h(-p) (h = class number). So for two such planes with gcd(m_p, m_q) = 2 the probe is C(0) = 242 h(-p) h(-q). | Any mismatch. |
 | D5 | Open, no prediction: does the E6 excess over the Midy-preserving control stay when all equal-v2 pairs below 700 are used, and does it concentrate in pairs with gcd 2? | (Exploratory.) |
 | D6 | Open, no prediction: rank of the base-10 probe among the probes given by all gear changes of plane q. | (Exploratory.) |
+
+## Experiment B (record E11): mixed-base combinations at larger scale. Written 2026-12-02.
+
+All bases below are primitive roots. n_i = m_i/2. For one prime p with bases b1 and b2 = b1^k, N_k(d) is the number of
+ticks with both planes Hitting at relative dial d. No Phase 2 probe was run before this was written.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| B1 | Different primes, same base: the pair landscape is flat exactly when gcd(n_i, n_j) = 1 (full-reptend primes below 2,000). Proved in one direction (C4); the other is a guess from C5. | A non-coprime pair that is flat. |
+| B2 | Gear duality: N_k(d) = N_{1/k}(-d/k) for every dial d. | Any mismatch. |
+| B3 | Same prime, different base: relative spread (CV) over dials falls like 1/sqrt(p). Median CV*sqrt(p) changes by less than a factor 1.5 from primes near 1,000 to primes near 30,000, in gears drawn at random. | A larger change. |
+| B4 | Open, no prediction: smallest N over all dials for same-prime pairs (p > 7), and for rosters of two bases on one prime plus a second prime. Does mixing bases give a two-state lock with fewer planes or smaller periods than 3 planes of one base? | (Exploratory.) |
