@@ -1,0 +1,15 @@
+# Who did what
+
+**Thomas Michael Chilzer Jr. (author).** Set the research direction and the goal. Originated the plane, node and Hit
+constructions (earlier work), the dial / "combination lock" idea and the "deterministic noise" idea. Chose what to
+run, supplied the Phase 2 experiment list, decides what is published, and is responsible for the published work.
+
+**Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
+the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
+drafted the documents and the web page; and handled the publishing steps at the author's request. Errors in these
+are most likely to come from this part, and independent review is invited.
+
+**ChatGPT (OpenAI), "Patch".** Took part in the conversation that set the direction (docs/origin.md).
+
+Claude is credited as a contributor and not listed as an author, because an AI system cannot take responsibility
+for a publication or hold its copyright.

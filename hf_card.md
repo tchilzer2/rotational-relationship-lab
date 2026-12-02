@@ -38,5 +38,5 @@ Headline findings (details, proofs and limits in `RESULTS.md`):
 6. 1024-bit planes: direct addressing in well under a millisecond, and the synchronized lock is solved exactly by CRT.
 7. Quantum stage is simulation only; no advantage is claimed.
 
-Author: Thomas Michael Chilzer Jr. Code and documents prepared with Anthropic's Claude; see the repository's AI
-assistance note.
+Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
+predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.

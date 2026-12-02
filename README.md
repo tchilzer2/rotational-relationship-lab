@@ -90,7 +90,9 @@ Results and charts are mirrored on Hugging Face:
 [LightSoldier7/rotational-relationship-lab](https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab).
 A readable summary is at [chilzer.com/lab](https://chilzer.com/lab).
 
-## AI assistance
+## Contributions and AI credit
+
+Full statement: [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 The research direction, the plane/Hit/dial concepts and the "combination lock" and "deterministic noise" ideas are the
 author's. The conversation that set the direction was held with ChatGPT. Code, experiments and these documents were

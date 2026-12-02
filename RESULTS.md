@@ -1,5 +1,8 @@
 # Results (run of 2026-12-01)
 
+Author: Thomas Michael Chilzer Jr. Code, predictions, proofs and analysis: Claude (Anthropic, Claude Opus 5.5), AI
+contributor. See CONTRIBUTIONS.md.
+
 Each section gives the statement, its status (**proved**, **exact computation in range**, or **exploratory**),
 the numbers, the record file in `results/`, and what would overturn it. Definitions are in README.md; the
 predictions were fixed beforehand in PREDICTIONS.md. Sections run from most to least informative.
