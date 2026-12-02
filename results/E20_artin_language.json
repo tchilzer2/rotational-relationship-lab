@@ -1,0 +1,67 @@
+{
+ "experiment": "E20_artin_language",
+ "script": "e20_artin_language.py",
+ "script_sha256": "6470e654a4a3a66ce2bf265a1cc8e1ec098aa4e6d2e5e7e2d83575c20c48d739",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 4.29,
+ "params": {
+  "bound": 10000000
+ },
+ "verdicts": {
+  "E20a_artin_density_within_0.5pct": "PASS",
+  "E20b_digit_counts_within_1": "PASS",
+  "E20b_hit_offsets_as_stated": "FAIL"
+ },
+ "artin_constant": 0.37395581361920227,
+ "checkpoints": [
+  {
+   "bound": "10^3",
+   "primes": 168,
+   "full_reptend": 60,
+   "density": 0.35714285714285715,
+   "relative_error": -0.044959740867849374,
+   "binomial_sd_relative": 0.0998246297254418
+  },
+  {
+   "bound": "10^4",
+   "primes": 1229,
+   "full_reptend": 467,
+   "density": 0.3799837266069976,
+   "relative_error": 0.016119318829292295,
+   "binomial_sd_relative": 0.03690765118074343
+  },
+  {
+   "bound": "10^5",
+   "primes": 9592,
+   "full_reptend": 3617,
+   "density": 0.37708507089241033,
+   "relative_error": 0.008367986695868135,
+   "binomial_sd_relative": 0.013211063005488612
+  },
+  {
+   "bound": "10^6",
+   "primes": 78498,
+   "full_reptend": 29500,
+   "density": 0.3758057530128156,
+   "relative_error": 0.004946946473994629,
+   "binomial_sd_relative": 0.004618097023377498
+  },
+  {
+   "bound": "10^7",
+   "primes": 664579,
+   "full_reptend": 248881,
+   "density": 0.37449422867710236,
+   "relative_error": 0.0014397825579690604,
+   "binomial_sd_relative": 0.0015871539046259573
+  }
+ ],
+ "digit_language": {
+  "primes_checked": 29500,
+  "direct_checked": 3617,
+  "worst_digit_deviation": 0.8000000000029104,
+  "hit_count_rule": "Hits = (p-1)/3 if p = 1 mod 3, and (p-1)/3 + 2/3 if p = 2 mod 3",
+  "hit_rule_holds": true
+ }
+}
