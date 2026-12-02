@@ -43,3 +43,13 @@ ticks with both planes Hitting at relative dial d. No Phase 2 probe was run befo
 | B2 | Gear duality: N_k(d) = N_{1/k}(-d/k) for every dial d. | Any mismatch. |
 | B3 | Same prime, different base: relative spread (CV) over dials falls like 1/sqrt(p). Median CV*sqrt(p) changes by less than a factor 1.5 from primes near 1,000 to primes near 30,000, in gears drawn at random. | A larger change. |
 | B4 | Open, no prediction: smallest N over all dials for same-prime pairs (p > 7), and for rosters of two bases on one prime plus a second prime. Does mixing bases give a two-state lock with fewer planes or smaller periods than 3 planes of one base? | (Exploratory.) |
+
+## Experiment A (record E12): arbitrary dials on the 1024-bit planes. Written 2026-12-02.
+
+The 12 planes of E4 (results/E4_planes_1024_12.json), each now with its own random dial.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| A1 | The generalized CRT opens the lock (every plane Hits) for 20 random dial vectors on all 12 planes, using about 3 plane evaluations per plane on average (between 2.4 and 3.6). Every tick is checked directly. | A wrong tick, or the mean outside that range. |
+| A2 | Any chosen pattern (each plane Hit or not, and class bit for the Hit planes) can be reached the same way: 20 random patterns, all verified. | A pattern not reached. |
+| A3 | Density of joint Hits for the first 4 planes at random dials: a fresh 200,000-sample 95% Wilson interval contains 1/81, and so does one at zero dials. (E4's slightly high value was a sampling fluctuation.) | Either interval misses 1/81. |
