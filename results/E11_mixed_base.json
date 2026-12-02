@@ -1,11 +1,11 @@
 {
  "experiment": "E11_mixed_base",
  "script": "e11_mixed_base.py",
- "script_sha256": "b70108d4b4751aadf3f6347001d0796ebe78f837614d943cac75a4764cf837eb",
+ "script_sha256": "a01c5faff07eedc80d3cbc301c5801f7708c0475a16edd47d9b636ac2622b02c",
  "python": "3.14.3",
  "numpy": "2.4.4",
  "platform": "Windows-11-10.0.26300-SP0",
- "runtime_seconds": 5.46,
+ "runtime_seconds": 5.43,
  "params": {
   "seed": 20261202
  },
@@ -452,6 +452,219 @@
     ]
    }
   ],
+  "n2_primes": [
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97,
+   101,
+   103,
+   107,
+   109,
+   113,
+   127,
+   157
+  ],
+  "n2_examples": [
+   {
+    "p": 11,
+    "bases": [
+     2,
+     6
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 11,
+    "bases": [
+     2,
+     7
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 11,
+    "bases": [
+     2,
+     8
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 11,
+    "bases": [
+     6,
+     7
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 11,
+    "bases": [
+     6,
+     8
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 11,
+    "bases": [
+     7,
+     8
+    ],
+    "dial": 0,
+    "period": 10
+   },
+   {
+    "p": 13,
+    "bases": [
+     2,
+     6
+    ],
+    "dial": 0,
+    "period": 12
+   },
+   {
+    "p": 13,
+    "bases": [
+     2,
+     7
+    ],
+    "dial": 0,
+    "period": 12
+   },
+   {
+    "p": 13,
+    "bases": [
+     2,
+     11
+    ],
+    "dial": 2,
+    "period": 12
+   },
+   {
+    "p": 13,
+    "bases": [
+     6,
+     7
+    ],
+    "dial": 2,
+    "period": 12
+   },
+   {
+    "p": 13,
+    "bases": [
+     6,
+     11
+    ],
+    "dial": 0,
+    "period": 12
+   },
+   {
+    "p": 13,
+    "bases": [
+     7,
+     11
+    ],
+    "dial": 0,
+    "period": 12
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     5
+    ],
+    "dial": 1,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     6
+    ],
+    "dial": 2,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     7
+    ],
+    "dial": 6,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     10
+    ],
+    "dial": 6,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     11
+    ],
+    "dial": 2,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     12
+    ],
+    "dial": 1,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     3,
+     14
+    ],
+    "dial": 1,
+    "period": 16
+   },
+   {
+    "p": 17,
+    "bases": [
+     5,
+     6
+    ],
+    "dial": 6,
+    "period": 16
+   }
+  ],
+  "n2_pairs": 1142,
   "triples_dial_settings": 364144,
   "two_state_triples": 54556,
   "smallest": [

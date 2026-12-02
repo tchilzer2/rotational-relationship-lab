@@ -38,5 +38,8 @@ Headline findings (details, proofs and limits in `RESULTS.md`):
 6. 1024-bit planes: direct addressing in well under a millisecond, and the synchronized lock is solved exactly by CRT.
 7. Quantum stage is simulation only; no advantage is claimed.
 
+Phase 2 (2026-12-02), experiments A to D, is in `RESULTS_PHASE2.md` with records E9 to E12: the digit-noise probe measures
+class numbers; landscapes are flat exactly when half-periods are coprime (below 2,000); arbitrary dials on 1024-bit planes.
+
 Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
 predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.

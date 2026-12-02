@@ -82,6 +82,18 @@ for p in PR:
     if best:
         pair_min.append(dict(p=p, min_N=best[0], bases=best[1:]))
 two_pairs = [x for x in pair_min if x["min_N"] == 2]
+# Added after the first run (no prediction attached): the minimum is usually 0 and hides where N = 2 occurs.
+n2 = []
+for p in PR:
+    R = roots(p)
+    H = {b: hit_indicator(p, b) for b in R}
+    for x, y in itertools.combinations(R, 2):
+        L = corr(H[x], H[y])
+        for d in np.nonzero(L == 2)[0][:1]:
+            t = np.arange(p - 1)
+            assert int((H[x][t] & H[y][(t + d) % (p - 1)]).sum()) == 2
+            n2.append(dict(p=p, bases=[x, y], dial=int(d), period=p - 1))
+n2_primes = sorted({r["p"] for r in n2})
 
 two_state, searched = [], 0
 S = [p for p in PR if p < 62]
@@ -118,7 +130,8 @@ verdicts = {"B1_flat_iff_coprime_half_periods": "PASS" if b1_ok else "FAIL", "B2
             "B3_spread_scales_as_inverse_sqrt": "PASS" if b3_ok else "FAIL"}
 save("E11_mixed_base", __file__, dict(params=dict(seed=20261202), verdicts=verdicts,
      b1=dict(pairs=n_pairs, coprime=n_coprime, exceptions=exc[:50], exceptions_count=len(exc)), b2_checked=b2_n, b3=spread,
-     b4=dict(same_prime_pairs=pair_min, two_state_pairs=two_pairs, triples_dial_settings=searched, two_state_triples=len(two_state),
+     b4=dict(same_prime_pairs=pair_min, two_state_pairs=two_pairs, n2_primes=n2_primes, n2_examples=n2[:20], n2_pairs=len(n2), triples_dial_settings=searched, two_state_triples=len(two_state),
              smallest=two_state[:10])), t0)
 print("B1", n_pairs, n_coprime, len(exc), exc[:8], "\nB2", b2_ok, b2_n, "\nB3", spread, "\nB4 two-state pairs", two_pairs[:5],
       "\ntriples", searched, len(two_state), two_state[:2])
+print("N=2 primes", len(n2_primes), n2_primes[:12], "of", len(PR), n2[:2])

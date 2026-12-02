@@ -57,6 +57,13 @@ runs, in [`PREDICTIONS.md`](PREDICTIONS.md).
    same error. These are theoretical query counts, with no hardware and no speedup claimed. Exact classical CRT
    counting already gives N for moderate rosters. An OpenQASM file is included for a later hardware stage.
 
+## Phase 2 (2026-12-02)
+
+Experiments A to D, with predictions committed before each run ([PREDICTIONS_PHASE2.md](PREDICTIONS_PHASE2.md)), are in
+[RESULTS_PHASE2.md](RESULTS_PHASE2.md): the noise probe measures class numbers, mixed bases, multi-plane landscapes, and
+arbitrary dials on the 1024-bit planes. Scripts: `e9_multiplane.py` (C), `e10_controls.py` (D), `e11_mixed_base.py` (B),
+`e12_dials_1024.py` (A). Experiment E (quantum comparison) has not been run.
+
 ## Run it
 
 ```
