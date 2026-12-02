@@ -1,0 +1,542 @@
+{
+ "experiment": "E12_dials_1024",
+ "script": "e12_dials_1024.py",
+ "script_sha256": "26d26a990c58e535933d59bfd354903b629083827b3829077bd270a56fa1c7f6",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 140.28,
+ "params": {
+  "samples": 200000,
+  "seed": 20261202
+ },
+ "verdicts": {
+  "A1_random_dial_lock": "PASS",
+  "A2_any_pattern": "PASS",
+  "A3_density_one_over_81": "PASS"
+ },
+ "evaluations_per_plane_all_hit": 2.8125,
+ "evaluations_pattern_total": 1132,
+ "rows": [
+  {
+   "kind": "all Hit",
+   "evaluations": 37,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 37,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 41,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 33,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 25,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 28,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 38,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 27,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 29,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 42,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 32,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 34,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 32,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 39,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 40,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 20,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 27,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 33,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 39,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "all Hit",
+   "evaluations": 42,
+   "verified": true,
+   "T_digits": 3693
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2
+   ],
+   "evaluations": 50,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    2,
+    2,
+    1,
+    0,
+    2,
+    0,
+    1,
+    2,
+    0,
+    0,
+    2
+   ],
+   "evaluations": 45,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    0,
+    2,
+    0,
+    1,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "evaluations": 44,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "evaluations": 98,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "evaluations": 26,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "evaluations": 59,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1
+   ],
+   "evaluations": 36,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    0,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    1
+   ],
+   "evaluations": 22,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    1,
+    2,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    2,
+    2,
+    2
+   ],
+   "evaluations": 72,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "evaluations": 79,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    1,
+    2,
+    1,
+    2,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2,
+    0
+   ],
+   "evaluations": 46,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0
+   ],
+   "evaluations": 57,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "evaluations": 77,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "evaluations": 54,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    2,
+    0,
+    2
+   ],
+   "evaluations": 55,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "evaluations": 34,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "evaluations": 75,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1
+   ],
+   "evaluations": 111,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    1,
+    2,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "evaluations": 51,
+   "verified": true
+  },
+  {
+   "kind": "pattern",
+   "pattern": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    2
+   ],
+   "evaluations": 41,
+   "verified": true
+  }
+ ],
+ "density": {
+  "zero dials": {
+   "samples": 199990,
+   "hits": 2447,
+   "estimate": 0.01223561178058903,
+   "wilson95": [
+    0.011763075742263835,
+    0.012726885664018635
+   ]
+  },
+  "random dials": {
+   "samples": 199990,
+   "hits": 2455,
+   "estimate": 0.012275613780689034,
+   "wilson95": [
+    0.011802299951105537,
+    0.01276766391866926
+   ]
+  }
+ }
+}
