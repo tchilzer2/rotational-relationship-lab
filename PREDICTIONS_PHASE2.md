@@ -17,3 +17,17 @@ before this was written.
 | C4 | Put n_i = m_i/2. If the n_i are pairwise coprime, every n_j is the same at every dial setting (a flat landscape). | Any dependence on dials. |
 | C5 | Open, no prediction: are there triples whose three pair landscapes are all flat while the triple landscape is not? | (Exploratory.) |
 | C6 | Open, no prediction: in rosters of 4 to 7 planes, how often does a random dial setting give N = 0, N = 2, or repeated Hits (all planes Hit at consecutive ticks)? Compared with random Hit sets of the same sizes that keep the half-turn. | (Exploratory.) |
+
+## Experiment D (record E10): deterministic controls beyond the Midy relationship. Written 2026-12-02.
+
+D_p(t) = 2*digit - 9 as in E6; "gear" means changing the base to another primitive root. Classical facts used: the
+digit is (10 r_t - r_{t+1})/p, and Girstmair's class-number formula. No Phase 2 probe was run before this was written.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| D1 | Mixed-parity silence: if the probe on p is odd under the half-turn (D, or the class sign) and the probe on q is even (Hit deviation), the correlation is zero at every lag whenever v2(m_p) >= v2(m_q). | A nonzero value. |
+| D2 | Class-sign probe (+1/-1 on Hits by class bit, 0 elsewhere): silent for every pair with different v2, like E6. | A nonzero value. |
+| D3 | Filter law: the DFT of D over the period is the DFT of the remainders times 2(10 - w^(+-j))/p at every nonzero frequency j. So the digit probe carries no more than the remainder cycle does. | Error above 1e-9 relative. |
+| D4 | For full-reptend p = 3 mod 4, p > 7, the sum of D over even ticks minus the sum over odd ticks is -22 h(-p) (h = class number). So for two such planes with gcd(m_p, m_q) = 2 the probe is C(0) = 242 h(-p) h(-q). | Any mismatch. |
+| D5 | Open, no prediction: does the E6 excess over the Midy-preserving control stay when all equal-v2 pairs below 700 are used, and does it concentrate in pairs with gcd 2? | (Exploratory.) |
+| D6 | Open, no prediction: rank of the base-10 probe among the probes given by all gear changes of plane q. | (Exploratory.) |
