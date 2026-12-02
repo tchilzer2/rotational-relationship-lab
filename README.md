@@ -32,6 +32,9 @@ runs, in [`PREDICTIONS.md`](PREDICTIONS.md).
    (0, 0, 12) has exactly the two joint ticks 96 and 240 (period 288). Four such triples exist below 300.
    **No pair** reaches two states at any dial: all 15,225 pairs of full-reptend primes below 3,000 were checked, every
    dial setting, exactly.
+   **Correction (Phase 3):** two statements here were wrong because Phase 1 recorded each roster's *minimum* over dials. The pair
+   (7, 19) is two-state at relative dial 1 (it extends the single two-state plane 7), and there are 7 two-state triples
+   below 300, not 4. Apart from (7, 19), no pair below 10^6 is two-state at any dial. See [RESULTS_PHASE3.md](RESULTS_PHASE3.md).
 2. **The independence estimate is exactly the dial average.** Averaged over every dial setting, N equals
    T·∏(Hits/period). This is proved in RESULTS.md and checked exactly on every pair and triple. The recorded 11-plane
    cores (N = 2 at zero dials) sit at the 24th to 64th percentile of their dial landscapes, which are strongly skewed
@@ -55,21 +58,41 @@ runs, in [`PREDICTIONS.md`](PREDICTIONS.md).
 7. **Quantum stage (simulation only).** A gate-level QFT circuit on the joint-Hit state agrees with the classical DFT
    to 1e-16. Simulated amplitude estimation needs about the square root as many queries as Monte Carlo for the
    same error. These are theoretical query counts, with no hardware and no speedup claimed. Exact classical CRT
-   counting already gives N for moderate rosters. An OpenQASM file is included for a later hardware stage.
+   counting already gives N for moderate rosters. The QFT circuit has 60 gates (10 Hadamard, 45 controlled-phase, 5 swap).
+   Phase 3 adds complete compiled programs with state preparation and oracle (`results/qrre_*.qasm`).
 
 ## Phase 2 (2026-12-02)
 
 Experiments A to D, with predictions committed before each run ([PREDICTIONS_PHASE2.md](PREDICTIONS_PHASE2.md)), are in
 [RESULTS_PHASE2.md](RESULTS_PHASE2.md): the noise probe measures class numbers, mixed bases, multi-plane landscapes, and
 arbitrary dials on the 1024-bit planes. Scripts: `e9_multiplane.py` (C), `e10_controls.py` (D), `e11_mixed_base.py` (B),
-`e12_dials_1024.py` (A). Experiment E (quantum comparison) has not been run.
+`e12_dials_1024.py` (A). Experiment E (quantum comparison) was run in Phase 3.
+
+## Phase 3 (2026-12-02): re-analysis, open questions, experiment E
+
+[RESULTS_PHASE3.md](RESULTS_PHASE3.md) (predictions committed first: [PREDICTIONS_PHASE3.md](PREDICTIONS_PHASE3.md)).
+It re-runs and re-checks everything, corrects two Phase 1 statements, and adds five parts toward the relationship
+engine:
+* **Private-prime reduction:** planes interact only through the prime-power gears they share.
+* **Resonance law:** dial landscapes are built from each plane's own frequency spectrum. Flat ⇔ coprime half-periods
+  holds for all 435 million pairs below 10^6.
+* **Class numbers:** a plane's even/odd Hit balance is −(3/p)·h(−3p) (held-out tested). The twelve 1024-bit planes'
+  landscape is therefore known exactly, without sampling.
+* **Relationship compiler:** complete OpenQASM amplitude-estimation programs, verified gate by gate. The quantum
+  comparison concludes that estimation beats sampling but not the algebra, and no advantage is claimed.
+* **Discovery engine v0:** a hypothesis ledger with held-out testing. It re-found three class-number laws blind.
+
+Scripts `e13_reduction.py` … `e23_discovery.py`, modules `lab/landscape.py`, `lab/qcompile.py`, `lab/discovery.py`.
+
+**About the DOI.** 10.5281/zenodo.24737534 is the concept DOI and always resolves to the newest version. Each version
+also has its own record number.
 
 ## Run it
 
 ```
 pip install numpy matplotlib sympy
 python run_all.py --quick     # about a minute
-python run_all.py             # published settings, about 15 minutes
+python run_all.py             # published settings, about an hour on 14 cores (Phase 3 sieve to 10^6 ~20 min)
 ```
 Every experiment writes `results/<ID>.json` with its script hash, versions, parameters, the PASS/FAIL verdict for
 each prediction, and the raw numbers. `charts/` is redrawn from those files. `tests/test_core.py` checks every fast
@@ -87,7 +110,7 @@ method against brute force.
 ## What is and is not claimed
 
 Everything stated as PASS is either proved (the proofs are short and given in RESULTS.md) or an exact computation in
-the stated range. Ranges are finite. "No pair reaches two states" is verified below 3,000, not proved. Shared
+the stated range. Ranges are finite. "No pair other than (7, 19) is two-state" is verified below 10^6 (Phase 3), not proved. Shared
 structure is called classical where it is: Midy's theorem, the generalized CRT, primitive roots, and amplitude
 estimation (Brassard, Hoyer, Mosca, Tapp 2002). No quantum advantage is claimed.
 

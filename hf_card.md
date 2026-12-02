@@ -28,7 +28,7 @@ repository and run `python run_all.py`.
 Headline findings (details, proofs and limits in `RESULTS.md`):
 
 1. With dials (offsets), 3 planes can form a two-state lock, e.g. (17, 19, 97) at dials (0, 0, 12). At zero dials the
-   smallest found is 4 planes. No pair below 3,000 is two-state at any dial.
+   smallest found is 4 planes. (Corrected in Phase 3: apart from the pair (7, 19), no pair below 10^6 is two-state at any dial.)
 2. The independence estimate T·∏(h/m) is exactly the average of the joint count over all dial settings.
 3. Only the Hit modulus 3 makes Hit sets invariant under the half-turn. Theorem 2 extends to any base, any even
    period, any dials and either direction.
@@ -40,6 +40,14 @@ Headline findings (details, proofs and limits in `RESULTS.md`):
 
 Phase 2 (2026-12-02), experiments A to D, is in `RESULTS_PHASE2.md` with records E9 to E12: the digit-noise probe measures
 class numbers; landscapes are flat exactly when half-periods are coprime (below 2,000); arbitrary dials on 1024-bit planes.
+
+Phase 3 (2026-12-02) is in `RESULTS_PHASE3.md` with records E13 to E23:
+* the private-prime reduction;
+* the resonance law (flat ⇔ coprime half-periods for all pairs below 10^6);
+* even/odd Hit balance = −(3/p)·h(−3p), held-out tested, which makes the 1024-bit landscape exact;
+* complete compiled quantum programs, with the honest comparison: estimation beats sampling, not the algebra;
+* discovery engine v0, with ledger `results/E23_ledger.jsonl`;
+* two corrections to Phase 1.
 
 Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
 predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.

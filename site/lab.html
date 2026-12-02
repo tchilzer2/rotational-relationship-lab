@@ -55,6 +55,9 @@
   planes suffice</strong>. For (17, 19, 97) at dials (0, 0, 12), all three Hit at exactly two ticks, 96 and 240, of the
   joint period 288. <strong>No pair</strong> of planes below 3,000 does this at any dial (15,225 pairs, every
   setting checked exactly).</p>
+  <p class="box"><strong>Correction (Phase 3):</strong> the pair (7, 19) is two-state at relative dial 1. It extends the
+  single two-state plane 7. There are 7 two-state triples below 300, not 4. Phase 1 recorded only each roster's
+  minimum over dials. Apart from (7, 19), no pair below 1,000,000 is two-state at any dial.</p>
   <img class="chart" src="lab-charts/e1_dial_map_17_19_97.png" alt="Heatmap of joint Hit counts over the dials of planes 19 and 97, with the two-state settings circled">
   <table>
     <tr><th>Roster</th><th>Dials</th><th>Period</th><th>Joint ticks</th></tr>
@@ -118,6 +121,32 @@
   <img class="chart" src="lab-charts/e12_density.png" alt="Confidence intervals for the four-plane joint Hit density contain 1/81">
   <p>The three-way question (C5) is untested so far and the quantum comparison has not been run. Details:
   <a href="https://github.com/tchilzer2/rotational-relationship-lab/blob/main/RESULTS_PHASE2.md">RESULTS_PHASE2.md</a>.</p>
+
+  <h2>Phase 3 (2 December 2026) <span class="tag">predictions committed first</span></h2>
+  <p>A full re-analysis: everything was re-run from a clean copy (every exact result reproduced), the open questions
+  were answered, the quantum comparison was run, and five parts of the relationship engine were built. 16 of 19
+  predictions passed. The 3 failures are documented.</p>
+  <p><strong>Planes interact only through the gears they share.</strong> A prime that divides only one plane's period
+  drops out exactly. Dial landscapes follow a resonance law built from each plane's own frequency spectrum. A pair's
+  landscape is flat exactly when the half-periods share no factor, which holds for all 435 million pairs below 1,000,000.</p>
+  <img class="chart" src="lab-charts/e16_sieve.png" alt="Of 435 million pairs, an exact sieve leaves 49,056, and only (7, 19) is two-state">
+  <p><strong>Hit balance is a class number.</strong> For full-reptend p = 1 mod 4, Hits on even ticks minus odd ticks
+  equals &minus;(3/p)&middot;h(&minus;3p), tested on held-out primes up to 10,000,000. It follows that the
+  dial landscape of the twelve 1024-bit planes is exactly flat, with no sampling needed.</p>
+  <img class="chart" src="lab-charts/e18_class_numbers.png" alt="Even minus odd Hits lies exactly on the lines plus and minus h(-3p)">
+  <p><strong>How strongly planes couple.</strong> Identical periods couple most, then same prime with different bases,
+  then shared factors, and coprime half-periods not at all. One law, &radic;(8 / period ratio), fits the family.</p>
+  <img class="chart" src="lab-charts/e19_coupling.png" alt="Spread of the dial landscape falls as the square root of 8 over the period ratio">
+  <p><strong>The quantum comparison.</strong> A relationship compiler now writes complete quantum programs (state
+  preparation, oracle, amplitude estimation), verified gate by gate up to 19 qubits. On the problem that remains hard,
+  quantum estimation beats sampling but not the classical class-number algebra. No quantum advantage is claimed.</p>
+  <img class="chart" src="lab-charts/e22_costs.png" alt="Operation counts against p for enumeration, Monte Carlo, amplitude estimation and the class-number route">
+  <p><strong>Artin's conjecture, probed.</strong> Up to 10,000,000 the share of primes with 10 as a primitive root is
+  within 0.14% of Artin's constant. This is evidence, not proof.</p>
+  <img class="chart" src="lab-charts/e20_artin.png" alt="Running share of full-reptend primes converging to Artin's constant">
+  <p>A first discovery engine tests hypotheses on held-out primes and records positives, negatives and inconclusive
+  results. It re-found three classical class-number laws without being told them. Details:
+  <a href="https://github.com/tchilzer2/rotational-relationship-lab/blob/main/RESULTS_PHASE3.md">RESULTS_PHASE3.md</a>.</p>
 
   <h2>What is not claimed</h2>
   <p>Ranges are finite. "No two-state pair" is verified below 3,000, not proved. The classical pieces are credited as

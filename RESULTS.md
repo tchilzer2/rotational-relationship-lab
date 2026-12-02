@@ -33,6 +33,12 @@ full-reptend primes below 3,000. One pair, (7, 19), can be closed completely (N 
 *Conjecture (extended from 14.3): no pair of planes is two-state at any dial setting.* It would be overturned by
 a single pair with min N = 2.
 
+> **Correction (Phase 3):** both statements above are wrong as worded. Phase 1 recorded each roster's *minimum* over all dials, so
+> a roster whose landscape takes the value 2 but also 0 was missed. (7, 19) is two-state at relative dial 1 (ticks 5
+> and 14). It extends the single two-state plane 7, the same exception as Conjecture 14.3. Below 300 there are 7 two-state
+> triples, not 4: add (17, 29, 113), (17, 97, 193), (19, 61, 181). Phase 3 (RESULTS_PHASE3.md, sections 3 and 5) checks
+> every dial correctly: apart from (7, 19), no pair below 10^6 is two-state, and there are 17 two-state triples below 1,000.
+
 ### 1b. The dial average is exactly the independence estimate.
 *Proved, and checked exactly (rational arithmetic) on all 15,225 pairs and 1,540 triples.*
 
@@ -147,6 +153,7 @@ pass sympy's BPSW test plus 20 Miller–Rabin rounds: they are probable primes, 
   At 4 planes the interval sits just above (1/3)^4 = 0.0123. That prediction ignores that all these periods share the
   factor 2 (Hits split unevenly between even and odd ticks). One interval in four missing at the 95% level is not
   strong evidence either way. It is recorded as an open point, not a finding.
+  *Closed in Phase 3:* the exact four-plane density is 1/81 + 10^-309 (RESULTS_PHASE3.md section 4). The value above was sampling noise.
 * **Reproducibility note.** The 12 planes are fixed in `results/E4_planes_1024_12.json` and re-certified on every
   run (primality of p and of every factor of p − 1, order of 10 equal to p − 1). The first version of the generator
   drew from sympy's unseeded random source, so regenerating from scratch gives different (equally valid) planes. The
@@ -160,7 +167,7 @@ kind of range.
 
 ## 7. Quantum stage (E8, `results/E8_quantum_stage.json`, `results/qft_roster.qasm`)
 
-*Simulation only.* A 10-qubit QFT circuit (55 gates: Hadamards, controlled phases, swaps), applied gate by gate to
+*Simulation only.* A 10-qubit QFT circuit (60 gates: 10 Hadamards, 45 controlled phases, 5 swaps; "55" in the first version was a counting slip), applied gate by gate to
 the normalized joint-Hit state of (7, 19, 23) (T = 198, J has 16 ticks), matches the classical DFT power spectrum to
 1.5e-16. The strongest outcomes (0, 341, 683, …) sit near multiples of 1024/3, because every joint tick of this roster is
 ≡ 2 (mod 3), which is inherited from plane 7, whose Hits are ticks 2 and 5. This is the same truncated-period peak

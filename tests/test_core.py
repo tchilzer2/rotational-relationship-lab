@@ -46,6 +46,36 @@ def test_triple_landscape():
         assert L[o2, o3] == joint_count_bruteforce([Plane(7), Plane(19, dial=o2), Plane(23, dial=o3)])
 
 
+def test_reduction_matches_bruteforce():
+    from lab.landscape import Roster
+    rng = random.Random(7)
+    for _ in range(40):
+        ps = rng.sample([5, 7, 11, 13, 17, 19, 23, 29, 31, 37], rng.randint(1, 3))
+        planes = [(p, rng.choice([b for b in range(2, 13) if b % p]), rng.choice([1, -1])) for p in ps]
+        ro = Roster(planes)
+        dials = [rng.randrange(m) for m in ro.m]
+        pl = [Plane(p, b, d, o) for (p, b, d), o in zip(planes, dials)]
+        assert ro.N(dials) == joint_count_bruteforce(pl)
+
+
+def test_resonance_law_pair():
+    from lab.landscape import Roster, hit_spectrum
+    ro = Roster([(7, 10, 1), (19, 10, 1)])
+    G = np.stack(np.meshgrid(np.arange(6), np.arange(18), indexing="ij"), -1).reshape(-1, 2)
+    N = ro.N_many(G).reshape(6, 18).astype(float)
+    F = np.fft.fftn(N) / N.size
+    i, j = np.indices((6, 18))
+    pred = ro.T * hit_spectrum(7)[i] * hit_spectrum(19)[j] * (((i * 3 + j) % 18) == 0)
+    assert np.abs(F - pred).max() < 1e-9
+
+
+def test_compiler_matches_canonical():
+    from lab.qcompile import canonical_distribution, compile_amplitude_estimation, simulate_qasm
+    marked = [int(t) for t in np.nonzero(hit_indicator(17))[0]]
+    dist, _ = simulate_qasm(compile_amplitude_estimation(marked, 4, 4, "test"))
+    assert np.abs(dist - canonical_distribution(len(marked) / 16, 16)).max() < 1e-9
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

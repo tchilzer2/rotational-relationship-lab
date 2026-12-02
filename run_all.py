@@ -1,6 +1,6 @@
 """Run the whole lab: self-checks, every experiment at its published settings, then the charts.
 
-    python run_all.py            # full settings (about 15 minutes; E4 spends most of it finding 1024-bit planes)
+    python run_all.py            # full settings (about an hour on 14 cores; the Phase 3 sieve to 10^6 takes ~20 minutes)
     python run_all.py --quick    # small settings for a fast check (about 1 minute)
 
 Requirements: Python 3.10+, numpy, matplotlib, sympy (E4 only). Each experiment writes results/<ID>.json with its
@@ -22,8 +22,19 @@ steps = [
     ["experiments/e10_controls.py", *(["300", "50"] if quick else ["700", "200"])],
     ["experiments/e11_mixed_base.py"],
     ["experiments/e12_dials_1024.py", "20000" if quick else "200000"],
+    ["experiments/e13_reduction.py", "300" if quick else "2000"],
+    ["experiments/e14_resonance.py"],
+    ["experiments/e15_e16_sieve.py", "3000" if quick else "1000000"],
+    ["experiments/e17_cores_triples.py", *(["2000", "300"] if quick else ["100000", "1000"])],
+    ["experiments/e18_class_histograms.py", *(["20000", "10000"] if quick else ["100000", "50000"])],
+    ["experiments/e19_identical_periods.py"],
+    ["experiments/e20_artin_language.py", "100000" if quick else "10000000"],
+    ["experiments/e21_compiler.py"],
+    ["experiments/e22_quantum_comparison.py"],
+    ["experiments/e23_discovery.py", "20000" if quick else "100000"],
     ["experiments/make_charts.py"],
     ["experiments/make_charts_phase2.py"],
+    ["experiments/make_charts_phase3.py"],
 ]
 failed = []
 for s in steps:

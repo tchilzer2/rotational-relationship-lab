@@ -1,0 +1,101 @@
+{
+ "experiment": "E22_quantum_comparison",
+ "script": "e22_quantum_comparison.py",
+ "script_sha256": "47176527c8ec4dfecc3de9cde979ab9b5c762c6d5c0b3cf340aa7ce978e13439",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 1.02,
+ "verdicts": {
+  "E22_no_generic_amplitude_estimation_advantage": "PASS",
+  "E22_identity_holds_at_larger_p": "PASS"
+ },
+ "rows": [
+  {
+   "p": 1021,
+   "delta": -16,
+   "h_minus_3p": 16,
+   "identity_holds": true,
+   "enumerate_seconds": 0.0003595000016503036,
+   "class_number_sum_seconds": 0.0003699000008055009,
+   "ae_queries_exact": 2342.507659183907,
+   "ae_queries_10pct": 1464.0672869899415,
+   "mc_samples_10pct": 834323.4899999996,
+   "modexp_gates_per_query_order_n3": 1000
+  },
+  {
+   "p": 10061,
+   "delta": 130,
+   "h_minus_3p": 130,
+   "identity_holds": true,
+   "enumerate_seconds": 0.00018679999629966915,
+   "class_number_sum_seconds": 0.0005018000010750256,
+   "ae_queries_exact": 23917.368877800178,
+   "ae_queries_10pct": 1839.7976059846292,
+   "mc_samples_10pct": 1317505.679753846,
+   "modexp_gates_per_query_order_n3": 2744
+  },
+  {
+   "p": 100057,
+   "delta": -140,
+   "h_minus_3p": 140,
+   "identity_holds": true,
+   "enumerate_seconds": 0.0011489999960758723,
+   "class_number_sum_seconds": 0.005676799999491777,
+   "ae_queries_exact": 233897.48694349566,
+   "ae_queries_10pct": 16706.963353106832,
+   "mc_samples_10pct": 108644422.88000001,
+   "modexp_gates_per_query_order_n3": 4913
+  },
+  {
+   "p": 1000193,
+   "delta": 498,
+   "h_minus_3p": 498,
+   "identity_holds": true,
+   "enumerate_seconds": 0.011162199996761046,
+   "class_number_sum_seconds": 0.06401570000161882,
+   "ae_queries_exact": 2343454.772313986,
+   "ae_queries_10pct": 47057.324745260754,
+   "mc_samples_10pct": 861919813.598134,
+   "modexp_gates_per_query_order_n3": 8000
+  },
+  {
+   "p": 10000189,
+   "delta": -2684,
+   "h_minus_3p": 2684,
+   "identity_holds": true,
+   "enumerate_seconds": 0.12435859999823151,
+   "class_number_sum_seconds": 0.7399973999999929,
+   "ae_queries_exact": 23408944.750557095,
+   "ae_queries_10pct": 87216.6346891099,
+   "mc_samples_10pct": 2960813467.8930607,
+   "modexp_gates_per_query_order_n3": 13824
+  }
+ ],
+ "measured_exponents": {
+  "enumeration": 0.9465284097909353,
+  "class_number_character_sum": 1.0566805927347012
+ },
+ "computed_exponents": {
+  "amplitude_estimation_10pct": 0.4968372399666262,
+  "monte_carlo_10pct": 0.9936744799332521
+ },
+ "cited_classical_and_quantum": [
+  {
+   "method": "Shanks baby-step giant-step for h(D)",
+   "cost": "about |D|^(1/4) group operations (|D|^(1/5) under GRH)",
+   "reference": "D. Shanks, Class number, a theory of factorization, and genera, Proc. Symp. Pure Math. 20 (1971)"
+  },
+  {
+   "method": "Hafner-McCurley subexponential class group algorithm",
+   "cost": "exp(O(sqrt(log|D| log log|D|))) (rigorous version under GRH)",
+   "reference": "J. L. Hafner, K. S. McCurley, J. Amer. Math. Soc. 2 (1989)"
+  },
+  {
+   "method": "Quantum class group algorithms (number fields of fixed degree)",
+   "cost": "polynomial in log|D|",
+   "reference": "S. Hallgren, STOC 2005; J.-F. Biasse, F. Song, SODA 2016"
+  }
+ ],
+ "reading": "Amplitude estimation beats Monte Carlo quadratically (exponent ~1/2 against ~1). It does not beat the classical algebraic route: delta(p) = -(3/p) h(-3p), and class numbers are computed classically far faster than sqrt(p). Exact recovery of delta by amplitude estimation needs ~p queries, no better than enumeration. The route to a genuine quantum advantage for this quantity is algebraic (quantum class group algorithms), not amplitude estimation."
+}

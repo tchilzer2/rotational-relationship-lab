@@ -29,3 +29,7 @@ t mod T at which every plane Hits.
 | E6 | Deterministic noise probe (the user's idea): let D_p(t) = digit - 4.5. For a pair whose periods have different 2-adic valuations, the cross-correlation sum over the joint period is **exactly zero at every lag**. For equal valuations it is generally nonzero. | A nonzero sum with unequal valuations. |
 | E7 | Digit matches between two planes at relative offset k average 1/10 of the ticks over all k. | The mean over k differs from T/10 * (digit-histogram product). |
 | E8 | A statevector simulation of the QFT circuit on a Hit-indicator state reproduces the classical DFT power spectrum to 1e-9. Amplitude estimation uses O(1/eps) Grover queries against O(1/eps^2) Monte Carlo samples. These are theoretical query counts, not a hardware speedup. | Simulation and FFT disagree. |
+
+
+Note added in Phase 3 (the table above is unchanged): E6 was implemented with D_p(t) = 2*digit - 9, which is
+2*(digit - 4.5). Scaling by 2 does not change any zero or percentile result.
