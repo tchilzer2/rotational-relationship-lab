@@ -7,6 +7,7 @@ authors:
     name-suffix: Jr.
 date-released: 2026-12-01
 version: 1.0.0
+doi: 10.5281/zenodo.24737534
 license: MIT
 repository-code: "https://github.com/tchilzer2/rotational-relationship-lab"
 references:

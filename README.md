@@ -1,5 +1,7 @@
 # Rotational Relationship Lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737534.svg)](https://doi.org/10.5281/zenodo.24737534)
+
 **Thomas Michael Chilzer Jr.** (independent researcher) · December 2026 · research code and findings, not peer reviewed
 
 A lab for mapping relationships between deterministic cycles: the decimal (and other-base) reciprocal orbits of
@@ -93,5 +95,8 @@ A readable summary is at [chilzer.com/lab](https://chilzer.com/lab).
 The research direction, the plane/Hit/dial concepts and the "combination lock" and "deterministic noise" ideas are the
 author's. The conversation that set the direction was held with ChatGPT. Code, experiments and these documents were
 prepared with Anthropic's Claude. Independent review of the proofs and code is invited.
+
+Cite as: Chilzer, T. M., Jr. (2026). *Rotational Relationship Lab* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24737534
+(this DOI always resolves to the latest version).
 
 License: text CC BY 4.0; code MIT.

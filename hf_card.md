@@ -12,6 +12,8 @@ size_categories:
 
 # Rotational Relationship Lab: results
 
+DOI: [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534)
+
 Machine-readable results and charts from the
 [Rotational Relationship Lab](https://github.com/tchilzer2/rotational-relationship-lab). The lab maps relationships
 between deterministic cycles: reciprocal orbits r(t) = b^(t+dial) mod p of primes ("planes"), with Hits defined as
