@@ -12,6 +12,9 @@ size_categories:
 
 # Rotational Relationship Lab: results
 
+> **Continued in part 2:** [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2), DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734). New work (Phase 5 on) goes there; this repository stays as the record of Phases 1–4.
+
+
 DOI: [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534)
 
 Machine-readable results and charts from the
