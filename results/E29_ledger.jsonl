@@ -1,0 +1,5 @@
+{"id": "H1", "statement": "N is even (Theorem 2)", "status": "positive", "train_true": 27354, "train": 27354, "held_out_true": 27354, "held_out": 27354, "time": "2026-12-03 10:01:06"}
+{"id": "H2", "statement": "N = 0 exactly when some pair of the roster has no joint Hit", "status": "positive", "train_true": 27354, "train": 27354, "held_out_true": 27354, "held_out": 27354, "time": "2026-12-03 10:01:06"}
+{"id": "H3", "statement": "N = 0 exactly when some pair or triple of the roster has no joint Hit", "status": "positive", "train_true": 26361, "train": 26361, "held_out_true": 26329, "held_out": 26329, "time": "2026-12-03 10:01:06"}
+{"id": "H4", "statement": "a two-state roster has an odd number of planes in its flip set", "status": "negative", "train_true": 22, "train": 28, "held_out_true": 14, "held_out": 16, "time": "2026-12-03 10:01:06"}
+{"id": "H5", "statement": "a two-state roster contains two planes from the same node", "status": "positive", "train_true": 28, "train": 28, "held_out_true": 16, "held_out": 16, "time": "2026-12-03 10:01:06"}

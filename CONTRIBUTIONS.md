@@ -1,7 +1,8 @@
 # Who did what
 
 **Thomas Michael Chilzer Jr. (author).** Set the research direction and the goal. Originated the plane, node and Hit
-constructions (earlier work), the dial / "combination lock" idea and the "deterministic noise" idea. Chose what to
+constructions (earlier work), the dial / "combination lock" idea and the "deterministic noise" idea. Set Phase 4's direction: engines on
+nodes and coupled nodes, persistence of known laws, and "nodes within nodes" built by staggers (hands stacked in turn). Chose what to
 run, supplied the Phase 2 experiment list, decides what is published, and is responsible for the published work.
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote

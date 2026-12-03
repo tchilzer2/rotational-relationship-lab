@@ -84,6 +84,23 @@ engine:
 
 Scripts `e13_reduction.py` … `e23_discovery.py`, modules `lab/landscape.py`, `lab/qcompile.py`, `lab/discovery.py`.
 
+## Phase 4 (2026-12-03): nodes, nodes of nodes, nodes within nodes
+
+[RESULTS_PHASE4.md](RESULTS_PHASE4.md) (predictions committed first: [PREDICTIONS_PHASE4.md](PREDICTIONS_PHASE4.md)).
+It brings in the certified 7-, 11- and 14-plane nodes of the earlier node research. 19 of 19 predictions passed.
+* **Coupling law (proved):** two two-state nodes coupled at any offset give exactly 0 or 2 states, and exactly two
+  offsets work, given by a formula. So nodes of nodes (and nodes of nodes of nodes) are always two-state or empty. A
+  96-plane two-state construct with period about 10^12 is built this way.
+* **Noise through nodes (proved + measured):** a node's even/odd imbalance is a weighted sum of the class numbers
+  h(-3p) of its planes. The class-number identity holds out to p = 2,483,713.
+* **Where nodes fall short of independence (measured):** only in the last few "hands". Below that, nodes match
+  independent planes to within about 7%.
+* **Staggers and nodes within nodes (measured + proved):** inner two-state nodes made of planes from different nodes
+  exist inside coupled clocks (5 planes at minimum without plane 7). A nesting law decides whether an outer node's
+  two states land on both inner states or on one.
+
+Module `lab/nodes.py`; scripts `e24_persistence.py` … `e28b_inner_without_7.py`; node data in `data/node_certificates/`.
+
 **About the DOI.** 10.5281/zenodo.24737534 is the concept DOI and always resolves to the newest version. Each version
 also has its own record number.
 

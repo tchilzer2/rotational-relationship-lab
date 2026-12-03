@@ -49,5 +49,12 @@ Phase 3 (2026-12-02) is in `RESULTS_PHASE3.md` with records E13 to E23:
 * discovery engine v0, with ledger `results/E23_ledger.jsonl`;
 * two corrections to Phase 1.
 
+Phase 4 (2026-12-03) is in `RESULTS_PHASE4.md` with records E24 to E29 (19 of 19 predictions passed):
+* the coupling law: two-state nodes coupled at any offset give 0 or 2 states, with two working offsets given by a
+  formula, so nodes of nodes are always two-state or empty (a 96-plane two-state construct is built this way);
+* noise through a node reads out a weighted sum of the class numbers h(−3p) of its planes;
+* nodes match independent planes except in the last few "hands" of the lock;
+* staggers and inner nodes: two-state nodes made of planes from different nodes inside a coupled clock, and a nesting law.
+
 Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
 predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.

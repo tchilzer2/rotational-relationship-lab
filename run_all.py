@@ -33,9 +33,16 @@ steps = [
     ["experiments/e21_compiler.py"],
     ["experiments/e22_quantum_comparison.py"],
     ["experiments/e23_discovery.py", "20000" if quick else "100000"],
+    ["tests/test_nodes.py"],
+    ["experiments/e24_persistence.py", "2000" if quick else "5000"],
+    ["experiments/e25_e27_coupling.py"],
+    ["experiments/e26_node_noise.py", *(["2000000", "20"] if quick else ["40000000", "200"])],
+    ["experiments/e28_e29_staggers.py", *(["5", "5", "4", "1000"] if quick else ["100", "200", "5", "2000"])],
+    ["experiments/e28b_inner_without_7.py", *(["4", "1000"] if quick else ["5", "2000"])],
     ["experiments/make_charts.py"],
     ["experiments/make_charts_phase2.py"],
     ["experiments/make_charts_phase3.py"],
+    ["experiments/make_charts_phase4.py"],
 ]
 failed = []
 for s in steps:
