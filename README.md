@@ -104,6 +104,15 @@ It brings in the certified 7-, 11- and 14-plane nodes of the earlier node resear
 
 Module `lab/nodes.py`; scripts `e24_persistence.py` … `e30_inner_without_7_full.py`; node data in `data/node_certificates/`.
 
+## Phase 5 (in design): a directed state engine
+
+[PHASE5_DRAFT.md](PHASE5_DRAFT.md) is the working draft, not results. In every coupled construct the node with the
+highest power of 2 in its period carries the one free bit, and the other nodes are pinned. Choosing between each
+coupling's two working offsets writes the pinned values. On the 96-plane construct, all 512 write combinations keep the
+lock at exactly two states and reach all 256 pinned patterns, combining by XOR. The free bit becomes the **Auxiliary
+Control** (Thomas's idea): a separately controlled noise source beside the LLM statistics (token probabilities,
+entropy, logit gaps) tested as input noise. Predictions will be committed before any Phase 5 run.
+
 **About the DOI.** 10.5281/zenodo.24737534 is the concept DOI and always resolves to the newest version. Each version
 also has its own record number.
 

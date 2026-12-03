@@ -7,8 +7,7 @@ run, supplied the Phase 2 experiment list, decides what is published, and is res
 For Phase 5 (the state engine, in design) he set the goal of a directed, working "state engine", chose to test all
 three LLM statistics (token probabilities, entropy, logit gaps) as input noise, and originated the **Auxiliary
 Control**: using the construct's free (carrier) bit as a separately controlled source of noise beside every input
-tested as noise. Other systems have kept a spare bit for control before; this use of it, in this engine, is his
-idea (2026-12-03).
+tested as noise (2026-12-03).
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
