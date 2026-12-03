@@ -25,7 +25,9 @@ def done(fig, name):
 e26 = J("E26_node_noise")
 fig, ax = plt.subplots(figsize=(7.5, 4))
 for col, nm, mk in ((S1, "7core", "o"), (S2, "17core", "s"), (S3, "23core", "^")):
-    r = next(x for x in e26["K_distribution"] if x["node"] == nm)
+    r = next((x for x in e26["K_distribution"] if x["node"] == nm), None)
+    if r is None:  # quick mode skips nodes with large periods
+        continue
     k = list(range(len(r["ratio"])))
     ax.plot(k, r["ratio"], color=col, lw=2, marker=mk, ms=8, label=nm)
 ax.axhline(1, color=INK2, lw=1, ls="--")
