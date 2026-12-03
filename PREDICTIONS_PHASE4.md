@@ -81,3 +81,20 @@ both inner states exactly when v2(T) = v2(T'), and both land on the same inner s
 | E28c | Nesting law: for every pair (inner two-state roster, outer two-state roster containing it) found in E28a and E28b, the outer states land on both inner states exactly when v2(T_outer) = v2(T_inner). | A counterexample. |
 | E28d | Open, no prediction: at which hand the rotation stagger first becomes two-state compared with block and random orders; how the inner nodes are made up (how many planes from each node); whether nesting chains run more than three levels deep. | (Exploratory.) |
 | E29 | Open, no prediction: the discovery ledger tests node-level statements on the rosters produced in E28 (split into training and held-out halves) and records each as positive / negative / inconclusive. | (Exploratory.) |
+
+## Part 3 (written 2026-12-03, before E30 runs): the complete inner-node search without plane 7
+
+E28b searched sub-rosters of the 33-plane core clock (planes with p < 2000, plane 7 excluded, recorded clock dials)
+up to 5 planes. Its merge skipped any roster whose intermediate state list passed 200,000, without recording the
+skip. A test of the new uncapped search on sizes 2-3 (whose answer, zero, was already published) showed
+intermediate lists of 808,142 states, so E28b's sizes 4-5 may have missed rosters. E30
+(`experiments/e30_inner_without_7_full.py`) repeats sizes 2-5 with no cap and extends the search to 6 planes,
+run in the background with no time limit.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E30a | The uncapped search agrees with E28b at every size it covered: 0 two-state rosters of 2, 3 and 4 planes, 10 of 5 planes. | Any count differs (then E28b's counts are corrected and the cap is named as the cause). |
+| E30b | Two-state rosters of 6 planes without plane 7 exist. (Reason: a plane whose Hits contain both ticks of a 5-plane inner node extends it; with 18 other planes and about a 1-in-9 chance each, about 20 are expected from the ten 5-plane nodes alone.) | None. |
+| E30c | Every two-state roster found, at every size, uses planes from at least two of the three nodes. | A single-node two-state roster without 7. |
+| E30d | Nesting law: for every 6-plane two-state roster containing a 5-plane two-state roster, the outer states land on both inner states exactly when v2(T_outer) = v2(T_inner). | A counterexample. |
+| E30e | Open, no prediction: how many 6-plane rosters are new minimal inner nodes (containing no smaller two-state roster), and how they split across the three nodes. | (Exploratory.) |
