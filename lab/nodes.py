@@ -99,19 +99,39 @@ def couple_sets(tick_sets, periods, offsets) -> tuple[list[int], int]:
     return joint_ticks(phases, list(periods))
 
 
-def superpair_landscape(ta, Ta, tb, Tb) -> np.ndarray:
-    """N(k) for two clocks with admissible tick sets ta (period Ta) and tb (period Tb) when the second gets offset k
-    (mod g = gcd(Ta, Tb)) and the first offset 0. The second clock's ticks become x - k, so a pair (a, x) meets when
-    a == x - k (mod g): N(k) = sum over pairs with k == x - a."""
+def superpair_landscape(ta, Ta, tb, Tb) -> tuple[dict[int, int], int]:
+    """Exact landscape of two clocks with admissible tick sets ta (period Ta) and tb (period Tb), when the second gets
+    offset k (mod g = gcd(Ta, Tb)) and the first offset 0. The second clock's ticks become x - k, so a pair (a, x)
+    meets (at exactly one tick of the joint period, by the CRT) when a == x - k (mod g).
+    Returns ({k: N(k)} for every k with N(k) > 0, g). Every k not listed has N(k) = 0."""
     g = math.gcd(Ta, Tb)
-    A = np.bincount(np.array(ta, dtype=np.int64) % g, minlength=g)
-    B = np.bincount(np.array(tb, dtype=np.int64) % g, minlength=g)
-    nz_a = np.nonzero(A)[0]
-    out = np.zeros(g, np.int64)
-    for a in nz_a:
-        for x in np.nonzero(B)[0]:
-            out[(x - a) % g] += A[a] * B[x]
-    return out
+    out: dict[int, int] = {}
+    for a in ta:
+        for x in tb:
+            k = (x - a) % g
+            out[k] = out.get(k, 0) + 1
+    return out, g
+
+
+def fold_signal(ticks_vals, g) -> dict[int, int]:
+    """Sum a sparse signal {tick: value} over residue classes mod g (zeros dropped)."""
+    out: dict[int, int] = {}
+    for t, v in ticks_vals.items():
+        out[t % g] = out.get(t % g, 0) + v
+    return {c: v for c, v in out.items() if v}
+
+
+def sparse_probe(sa: dict, Ta: int, sb: dict, Tb: int) -> dict[int, int]:
+    """C(k) = sum over the joint period of X_A(t) X_B(t + k) for sparse signals, exactly: sum_c A_c B_{c+k} with the
+    signals folded mod g = gcd(Ta, Tb). Returns the nonzero values only."""
+    g = math.gcd(Ta, Tb)
+    A, B = fold_signal(sa, g), fold_signal(sb, g)
+    out: dict[int, int] = {}
+    for c, va in A.items():
+        for d, vb in B.items():
+            k = (d - c) % g
+            out[k] = out.get(k, 0) + va * vb
+    return {k: v for k, v in out.items() if v}
 
 
 # ---------------------------------------------------------------- certificates
