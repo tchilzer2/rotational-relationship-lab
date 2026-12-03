@@ -49,7 +49,7 @@ Phase 3 (2026-12-02) is in `RESULTS_PHASE3.md` with records E13 to E23:
 * discovery engine v0, with ledger `results/E23_ledger.jsonl`;
 * two corrections to Phase 1.
 
-Phase 4 (2026-12-03) is in `RESULTS_PHASE4.md` with records E24 to E29 (19 of 19 predictions passed):
+Phase 4 (2026-12-03) is in `RESULTS_PHASE4.md` with records E24 to E30 (23 of 23 predictions passed; E30, the complete inner-node search to 6 planes, added in v1.3.1):
 * the coupling law: two-state nodes coupled at any offset give 0 or 2 states, with two working offsets given by a
   formula, so nodes of nodes are always two-state or empty (a 96-plane two-state construct is built this way);
 * noise through a node reads out a weighted sum of the class numbers h(−3p) of its planes;

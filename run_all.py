@@ -39,6 +39,7 @@ steps = [
     ["experiments/e26_node_noise.py", *(["2000000", "20"] if quick else ["40000000", "200"])],
     ["experiments/e28_e29_staggers.py", *(["5", "5", "4", "1000"] if quick else ["100", "200", "5", "2000"])],
     ["experiments/e28b_inner_without_7.py", *(["4", "1000"] if quick else ["5", "2000"])],
+    ["experiments/e30_inner_without_7_full.py", *(["4", "1000"] if quick else ["6", "2000"])],
     ["experiments/make_charts.py"],
     ["experiments/make_charts_phase2.py"],
     ["experiments/make_charts_phase3.py"],

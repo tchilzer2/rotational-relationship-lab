@@ -1,12 +1,12 @@
 # Phase 4 results: nodes, nodes of nodes, and nodes within nodes
 
 Predictions: [PREDICTIONS_PHASE4.md](PREDICTIONS_PHASE4.md), committed before each part ran (Part 1: commit
-`e7c25f8`; Part 2: commit `448fa3a`). Records: `results/E24_persistence.json`, `results/E25_E27_coupling.json`,
-`results/E26_node_noise.json`, `results/E28_E29_staggers.json`, `results/E28b_inner_without_7.json`,
-`results/E29_ledger.jsonl`. Module: `lab/nodes.py`.
+`e7c25f8`; Part 2: commit `448fa3a`; Part 3: commit `7fcc262`). Records: `results/E24_persistence.json`,
+`results/E25_E27_coupling.json`, `results/E26_node_noise.json`, `results/E28_E29_staggers.json`,
+`results/E28b_inner_without_7.json`, `results/E29_ledger.jsonl`, `results/E30_inner_without_7_full.json`. Module: `lab/nodes.py`.
 Self-checks: `tests/test_nodes.py`. Charts: `charts/p4_*.png`.
 
-**Score: 19 of 19 predictions passed.** One script bug was found and fixed during the run (E24e, below). The node
+**Score: 23 of 23 predictions passed** (19 in Parts 1–2, 4 in Part 3, E30, added in v1.3.1). One script bug was found and fixed during the run (E24e, below). The node
 data are the certified nodes of the earlier research (full-reptend-node-constraints, DOI 10.5281/zenodo.24639104),
 copied to `data/node_certificates/`. `lab/nodes.py` reproduces every one of them exactly before any experiment uses
 them: the nine nodes (three 11-plane cores, three 14-plane extensions, three 7-plane builds) with their ticks and
@@ -129,7 +129,8 @@ different nodes.
   * 19, 109, 17 (7-core) + 433, 1297 (17-core), period 1,296.
 
   This agrees with the earlier minimal-node result (4 planes is the smallest two-state node found anywhere without 7).
-  Inside a coupled clock, the smallest come out at 5.
+  Inside a coupled clock, the smallest come out at 5. (Section 5b confirms these counts with an uncapped search and
+  extends it to 6 planes. It also shows the 10 rosters are 6 distinct sets of primes, because plane 17 is in two nodes.)
 * **Greedy removal** from the full clock (200 random orders) gave 200 different minimal two-state sub-rosters, from
   which no single plane can be removed, with 13 to 18 planes. All 25 described in the results file (the smallest)
   use planes from all three nodes. The other 175 were recorded by size only.
@@ -142,6 +143,49 @@ land on both, 54 on one). The longest nesting chain found is 4 levels deep.
 This is the "hands" picture made exact. An inner node's two states either continue into the outer node's two states
 (in step) or both outer states sit on top of one inner state (out of step). It is the same 2-adic rule that decides
 silence and coupling.
+
+## 5b. The complete search to 6 planes, without plane 7 (Part 3; measured; E30)
+
+`experiments/e30_inner_without_7_full.py`, `results/E30_inner_without_7_full.json`, run log
+`results/E30_run_log.txt`. Predictions E30a–e were committed before the run (commit `7fcc262`).
+
+**Why it was rerun.** E28b's merge dropped any roster whose intermediate state list passed 200,000, without recording
+the drop. A test of the new search found intermediate lists of 808,142 states already at 3 planes, so E28b's counts
+needed an independent check. E30 has no cap. It sorts the 23 candidate planes by period and walks every subset as a
+prefix tree, so each roster's ticks come from its parent's ticks by one exact CRT merge. It visited all 145,498
+rosters of 1 to 6 planes; the largest intermediate list had 2,302,720 states. Running time 11 minutes, in the
+background (the earlier 15-minute limit was a self-imposed run cap, not a barrier).
+
+| ID | Prediction | Result |
+|----|------------|--------|
+| E30a | Same counts as E28b at 2–5 planes (0, 0, 0, 10) | **PASS.** Identical, roster for roster. The cap did not hide any inner node. |
+| E30b | 6-plane inner nodes exist | **PASS.** 94 two-state rosters of 6 planes. |
+| E30c | Every one uses planes from at least two nodes | **PASS.** All 10 five-plane and all 94 six-plane rosters mix nodes; 2 and 35 of them use all three. |
+| E30d | Nesting law for 5-inside-6 | **PASS.** 54 of 54 pairs: 42 with equal v2 land on both inner states, 12 with larger outer v2 land on one. |
+| E30e | (exploratory) new minimal 6-plane inner nodes | 47 of the 94 contain no 5-plane inner node: new building blocks. |
+
+**Plane 17 is in two nodes, and its two copies have the same Hits.** Plane 17 belongs to both the 7-core and the
+17-core. At the clock's offsets its two copies sit 52,040 ticks apart, which is 8 mod 16: exactly half of 17's
+period. Hits are unchanged by a half-turn (only h = 3 has this property, Phase 1). So the two copies have identical
+Hit sets, and any roster can use either copy with the same ticks. The class bit flips under a half-turn, so the two
+copies carry **opposite class signs at every tick**. Counted as sets of primes, the inner nodes are:
+
+| planes | rosters | distinct prime sets | minimal prime sets |
+|---|---|---|---|
+| 5 | 10 | 6 | 6 |
+| 6 | 94 | 60 | 32 |
+
+Four 6-plane rosters hold both copies of 17; each is a 5-plane inner node with its 17 doubled.
+
+**What the 6-plane inner nodes look like.**
+* Periods run from 1,296 to 20,736, small enough to check every tick directly. They are the smallest two-state parts
+  in the whole construct, and the natural parts for small, fully checkable engines.
+* v2 of the period: 4 or 5 in 68 of 94, 6 in 11, 2 in 9, and 8 in 6. All the v2 = 8 ones contain 193 and 257, whose
+  periods carry 2^6 and 2^8.
+* Most-used planes: 19 (in 75 of 94), 109 (64) and 97 (47) from the 7-core, then 1297 from the 17-core and 181 from
+  the 23-core. The 7-core supplies most of every inner node, and the other nodes supply the rest.
+* The smallest-period minimal ones: 17, 19, 97, 109 (7-core) + 193, 433 (17-core), period 1,728; and
+  17, 19, 61, 109 (7-core) + 433 (17-core) + 181 (23-core), period 2,160, which uses all three nodes.
 
 ## 6. Persistence of known laws at node scale (E24)
 
@@ -189,7 +233,9 @@ limited to small planes and up to 5 planes at the clock's dials.
 * **New here (measured):**
   * where the shortfall from independence sits (the last hands);
   * stagger paths, and locks that reopen;
-  * inner nodes mixing two nodes, with 5 planes the minimum without 7;
+  * inner nodes mixing two nodes, with 5 planes the minimum without 7, confirmed by an uncapped search, and 94
+    six-plane inner nodes, 47 of them new minimal ones (E30);
+  * the two copies of plane 17 in the core clock have identical Hits and opposite class signs;
   * pairwise blocking (H2);
   * E18 to 2.48 million;
   * flatness past 10⁶.
@@ -201,6 +247,6 @@ limited to small planes and up to 5 planes at the clock's dials.
 * **Untested / open:**
   * a proof of H2;
   * whether the reopen/close pattern of staggers has a rule;
-  * inner nodes of 6+ planes without 7 (not searched: the 6-plane search runs past 15 minutes);
+  * inner nodes of 7+ planes without 7 (the 6-plane search took 11 minutes; 7 planes is about 2.5 times as many rosters);
   * nodes of different bases;
   * whether the class-number readout of a node can be inverted to recover individual class numbers.
