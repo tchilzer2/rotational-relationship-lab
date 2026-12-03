@@ -45,3 +45,39 @@ work is the product of 2/g_j over the coupling steps.
 | E27c | The closed form k = b - a or b - a + g/2 reproduces the recorded offsets 52,040, 1,835 and 312,875 as members of the working sets. | Not a member. |
 | E27d | Nodes of nodes of nodes: coupling the two recorded three-node clocks (core and extended) with each other, and with the shared-seven clock, again gives only 0 or 2 states, with the predicted share. | Otherwise. |
 | E27e | Open, no prediction: how the working offsets are spread, how often a random offset vector for k nodes works, and whether some node pairs are "always compatible" (g = 2). | (Exploratory.) |
+
+## Part 2 (records E26, E28, E29). Written 2026-12-03, after Part 1 ran and before any Part 2 code ran.
+
+Part 1 passed (E24 needed one script fix, recorded in the results). Part 2 brings noise through nodes and staggers.
+
+### Derived before the run
+
+**Node noise decomposes into plane-pair noise.** For node signals that are sums of plane signals, X_A = sum_i x_i, the
+node-to-node probe over the joint period L = lcm(T_A, T_B) is
+C_AB(k) = sum over i in A, j in B of (L / lcm(m_i, m_j)) C_ij(k mod gcd(m_i, m_j)),
+since each plane pair's own probe repeats L / lcm(m_i, m_j) times inside L. With the plane silence theorem, only pairs
+with v2(m_i) = v2(m_j) can contribute to the digit-noise probe.
+
+**A node's even/odd imbalance is a class-number sum.** Let K(t) be the number of planes of a node Hitting at tick t.
+Every period is even, so the parity of t is the parity of t mod m_i, and each residue of plane i appears T/m_i times.
+With E18 (delta(p) = Hits at even ticks minus Hits at odd ticks = 0 for p = 3 mod 4, and -(3/p) h(-3p) for p = 1
+mod 4), and zero dials:
+sum over even t of K(t) - sum over odd t of K(t) = sum over planes with p = 1 mod 4 of (T/m_i) * (-(3/p_i)) h(-3 p_i).
+So noise through a whole node reads out a weighted sum of the class numbers of its member primes.
+
+**Nesting law (nodes within nodes).** Let R' be a two-state roster inside a two-state roster R (same dials), with
+periods T' | T. Every admissible tick of R is admissible for R', so R's two states reduce mod T' to R''s states. Since
+T/2 = 0 (mod T') when v2(T) > v2(T'), and T/2 = T'/2 (mod T') when v2(T) = v2(T'): **the two outer states land on
+both inner states exactly when v2(T) = v2(T'), and both land on the same inner state when v2(T) > v2(T').**
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E26a | The decomposition holds exactly for the digit-noise probe D (2*digit - 9 summed over the node) at every lag, for every pair of the three 7-plane nodes and the three 11-plane cores (dense signals, T up to about 1.1e7). | Any mismatch. |
+| E26b | In those probes, every plane pair with v2(m_i) != v2(m_j) contributes exactly zero. | A nonzero contribution. |
+| E26c | The class-number readout holds exactly for every node with T <= 4e7 (the three cores, two of the extensions, the three 7-plane nodes). The E18 identity holds for every p = 1 (mod 4) prime in the node pool, up to 2,483,713, which is 25 times past E18's tested range. | Any mismatch. |
+| E26d | Open, no prediction: the exact distribution of K (how many hands are in at each tick) for each node, compared level by level with independent planes. Where does the shortfall begin? (This bears on the open question of why nodes sit far below independence.) | (Exploratory.) |
+| E28a | Staggers: the planes of the three cores are added at the recorded clock dials in rotation (7core plane 1, 17core plane 1, 23core plane 1, 7core plane 2, ...), in block order, and in 100 random orders. Every prefix with N > 0 obeys Theorem 2, and every order ends at N = 2 with the recorded clock ticks. | Otherwise. |
+| E28b | Inner nodes exist: within the 33-plane coupled core clock at its recorded dials, there are two-state sub-rosters with fewer than 11 planes that use planes from at least two different nodes. | None found by greedy removal (200 random orders) and exhaustive search over subsets of up to 5 planes with p < 2000. |
+| E28c | Nesting law: for every pair (inner two-state roster, outer two-state roster containing it) found in E28a and E28b, the outer states land on both inner states exactly when v2(T_outer) = v2(T_inner). | A counterexample. |
+| E28d | Open, no prediction: at which hand the rotation stagger first becomes two-state compared with block and random orders; how the inner nodes are made up (how many planes from each node); whether nesting chains run more than three levels deep. | (Exploratory.) |
+| E29 | Open, no prediction: the discovery ledger tests node-level statements on the rosters produced in E28 (split into training and held-out halves) and records each as positive / negative / inconclusive. | (Exploratory.) |
