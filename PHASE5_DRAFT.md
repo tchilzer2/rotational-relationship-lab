@@ -106,5 +106,6 @@ Step 6 is the open, central question for Phase 5: **does what gets written chang
   leaves the machine. Whether its API gives per-token probabilities is to be checked first.
 
 ## 5. Scripts behind section 1
-Exploratory, kept in the session scratchpad: `write_test.py` (the three clocks, all 8 shift combinations) and
-`write96.py` (the 96-plane construct, all 512). They become `experiments/e31_*` once the predictions are committed.
+`experiments/p5_write_law_explore.py` (exploratory, not scored) reproduces every number in section 1: the three
+three-node clocks with all 8 shift combinations each, and the 96-plane construct with all 512. Scored Phase 5
+experiments will get their own scripts once the predictions are committed.
