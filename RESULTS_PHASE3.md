@@ -129,7 +129,7 @@ otherwise. The half-turn makes Ĥ_i vanish at odd f. Consequences:
   Artin's conjecture remains open (proved under GRH by Hooley). Computation cannot settle it.
 * **The 0–9 language across scales (proved).** Because a full-reptend cycle visits every remainder once, each digit
   occurs within 1 of (p−1)/10 times, and the Hit count is exactly (p−1)/3 (p ≡ 1 mod 3) or (p−1)/3 + 2/3
-  (p ≡ 2 mod 3), at every scale. **One part of E20b failed:** my stated formula for that Hit offset was garbled, and
+  (p ≡ 2 mod 3), at every scale. **One part of E20b failed:** Claude's stated formula for that Hit offset was garbled, and
   the correct rule is the one given here.
 
 ## 7. Experiment E: the quantum comparison (E21, E22)

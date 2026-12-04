@@ -50,7 +50,7 @@ runs, in [`PREDICTIONS.md`](PREDICTIONS.md).
    any prime whose period is even (full reptend or not), any dials and any mix of directions**: no counterexample in
    20,000 random rosters. Remove the conditions and it fails as predicted: all-odd periods, or any other Hit modulus,
    allow single-state rosters.
-4. **Your noise idea gives an exact symmetry.** When one plane's digit deviations are used as a deterministic probe
+4. **Thomas's noise idea gives an exact symmetry.** When one plane's digit deviations are used as a deterministic probe
    of another, the probe is **exactly silent at every lag** whenever the two periods have different 2-adic valuations
    (648 of 648 pairs). With equal valuations it is never silent (298 of 298). This follows from Midy's half-turn and
    is proved in RESULTS.md.
@@ -98,8 +98,8 @@ It brings in the certified 7-, 11- and 14-plane nodes of the earlier node resear
   96-plane two-state construct with period about 10^12 is built this way.
 * **Noise through nodes (proved + measured):** a node's even/odd imbalance is a weighted sum of the class numbers
   h(-3p) of its planes. The class-number identity holds out to p = 2,483,713.
-* **Where nodes fall short of independence (measured):** only in the last few "hands". Below that, nodes match
-  independent planes to within about 7%.
+* **Where nodes fall short of independence (measured):** only in the last few "hands". Below that, the three 11-plane nodes
+  match independent planes to within about 7% (ratios 0.95 to 1.07).
 * **Staggers and nodes within nodes (measured + proved):** inner two-state nodes made of planes from different nodes
   exist inside coupled clocks (5 planes at minimum without plane 7). A nesting law decides whether an outer node's
   two states land on both inner states or on one.
@@ -109,10 +109,11 @@ It brings in the certified 7-, 11- and 14-plane nodes of the earlier node resear
 
 Module `lab/nodes.py`; scripts `e24_persistence.py` … `e30_inner_without_7_full.py`; node data in `data/node_certificates/`.
 
-## v1.3.4 (2026-12-04): Part 1 complete
+## v1.3.4–v1.3.5 (2026-12-04): Part 1 complete
 
 Part 1 now holds Phases 1–4 only. The Phase 5 design draft (`PHASE5_DRAFT.md` and `experiments/p5_write_law_explore.py`),
-which v1.3.2–v1.3.3 carried here, is in part 2 with the rest of Phase 5, unchanged.
+which v1.3.2–v1.3.3 carried here, is in part 2 with the rest of Phase 5, unchanged. v1.3.5 corrects wording only: the 7% statement of Phase 4 now
+names the 11-plane nodes it was measured on, and two places that said "your" or "my" now name the person.
 
 **About the DOI.** 10.5281/zenodo.24737534 is the concept DOI and always resolves to the newest version. Each version
 also has its own record number.
@@ -158,7 +159,7 @@ The research direction, the plane/Hit/dial concepts and the "combination lock" a
 author's. The conversation that set the direction was held with ChatGPT. Code, experiments and these documents were
 prepared with Anthropic's Claude. Independent review of the proofs and code is invited.
 
-Cite as: Chilzer, T. M., Jr. (2026). *Rotational Relationship Lab* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24737534
+Cite as: Chilzer, T. M., Jr. (2026). *Rotational Relationship Lab, part 1: Phases 1–4*. Zenodo. https://doi.org/10.5281/zenodo.24737534
 (this DOI always resolves to the latest version).
 
 License: text CC BY 4.0; code MIT.

@@ -1,6 +1,6 @@
 ---
 license: cc-by-4.0
-pretty_name: Rotational Relationship Lab
+pretty_name: Rotational Relationship Lab, part 1 (Phases 1-4)
 tags:
 - number-theory
 - mathematics
@@ -10,10 +10,7 @@ size_categories:
 - n<1K
 ---
 
-# Rotational Relationship Lab: results
-
-> **Continued in part 2:** [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2), DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734). Phase 5, **the state engine** (v1.1.0), and Phase 6, **the Chilzer State Engine meets quantum systems** (v1.2.0–v1.4.0: a quantum measurement that returns class numbers, field dials, CSE calibration circuits, the class number read on three real IBM quantum computers, write averaging and the local-witness law), are there: [RESULTS_PHASE5.md](https://github.com/tchilzer2/rotational-relationship-lab-2/blob/main/RESULTS_PHASE5.md), [RESULTS_PHASE6.md](https://github.com/tchilzer2/rotational-relationship-lab-2/blob/main/RESULTS_PHASE6.md). This repository stays as the record of Phases 1–4.
-
+# Rotational Relationship Lab, part 1: results of Phases 1–4
 
 DOI: [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534)
 
@@ -56,8 +53,10 @@ Phase 4 (2026-12-03) is in `RESULTS_PHASE4.md` with records E24 to E30 (23 of 23
 * the coupling law: two-state nodes coupled at any offset give 0 or 2 states, with two working offsets given by a
   formula, so nodes of nodes are always two-state or empty (a 96-plane two-state construct is built this way);
 * noise through a node reads out a weighted sum of the class numbers h(−3p) of its planes;
-* nodes match independent planes except in the last few "hands" of the lock;
+* the 11-plane nodes match independent planes (within about 7%) except in the last few "hands" of the lock;
 * staggers and inner nodes: two-state nodes made of planes from different nodes inside a coupled clock, and a nesting law.
 
 Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
 predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.
+
+**Continued in part 2** (Phases 5–6: the Chilzer State Engine, including runs on real IBM quantum computers): data [LightSoldier7/rotational-relationship-lab-2](https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab-2), code [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2), DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734).
