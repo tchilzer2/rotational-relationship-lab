@@ -1,7 +1,9 @@
-# Rotational Relationship Lab
+# Rotational Relationship Lab, part 1: Phases 1–4
 
-> **Continued in part 2:** [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2), DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734). Phase 5, **the state engine** (v1.1.0), and Phase 6, **the Chilzer State Engine meets quantum systems** (v1.2.0–v1.4.0: a quantum measurement that returns class numbers, field dials, CSE calibration circuits, the class number read on three real IBM quantum computers, write averaging and the local-witness law), are there: [RESULTS_PHASE5.md](https://github.com/tchilzer2/rotational-relationship-lab-2/blob/main/RESULTS_PHASE5.md), [RESULTS_PHASE6.md](https://github.com/tchilzer2/rotational-relationship-lab-2/blob/main/RESULTS_PHASE6.md). This repository stays as the record of Phases 1–4.
-
+> **Part 1 holds Phases 1–4.** Phases 5–6 (the Chilzer State Engine, including the runs on real IBM quantum
+> computers) are in **part 2**: [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2),
+> DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734). The lab is published in parts because Zenodo
+> allows at most 100 files per record.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737534.svg)](https://doi.org/10.5281/zenodo.24737534)
 
@@ -25,7 +27,7 @@ meaningful questions about enormous deterministic cycles without printing them. 
 planes Hit together, and why? Which relationships are forced by structure, and which are free? How does a lab on
 classical computers set the exact baseline that any quantum method would have to beat?
 
-## Findings, most informative first
+## Phase 1 (2026-12-01): findings, most informative first
 
 Full statements, numbers and caveats are in [`RESULTS.md`](RESULTS.md). Predictions were written down before the
 runs, in [`PREDICTIONS.md`](PREDICTIONS.md).
@@ -107,14 +109,10 @@ It brings in the certified 7-, 11- and 14-plane nodes of the earlier node resear
 
 Module `lab/nodes.py`; scripts `e24_persistence.py` … `e30_inner_without_7_full.py`; node data in `data/node_certificates/`.
 
-## Phase 5 (in design): a directed state engine
+## v1.3.4 (2026-12-04): Part 1 complete
 
-[PHASE5_DRAFT.md](PHASE5_DRAFT.md) is the working draft, not results. In every coupled construct the node with the
-highest power of 2 in its period carries the one free bit, and the other nodes are pinned. Choosing between each
-coupling's two working offsets writes the pinned values. On the 96-plane construct, all 512 write combinations keep the
-lock at exactly two states and reach all 256 pinned patterns, combining by XOR. The free bit becomes the **Auxiliary
-Control** (Thomas's idea): a separately controlled noise source beside the LLM statistics (token probabilities,
-entropy, logit gaps) tested as input noise. Predictions will be committed before any Phase 5 run.
+Part 1 now holds Phases 1–4 only. The Phase 5 design draft (`PHASE5_DRAFT.md` and `experiments/p5_write_law_explore.py`),
+which v1.3.2–v1.3.3 carried here, is in part 2 with the rest of Phase 5, unchanged.
 
 **About the DOI.** 10.5281/zenodo.24737534 is the concept DOI and always resolves to the newest version. Each version
 also has its own record number.
