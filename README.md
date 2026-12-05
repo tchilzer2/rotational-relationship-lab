@@ -166,4 +166,9 @@ License: text CC BY 4.0; code MIT.
 
 ## Home
 
-The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
+The home of this work is the **Chilzer Quantum Lab™** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
+
+
+## Trademarks
+
+Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
