@@ -60,3 +60,11 @@ Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opu
 predictions, proofs, analysis and documents. See `CONTRIBUTIONS.md` in the GitHub repository.
 
 **Continued in part 2** (Phases 5–6: the Chilzer State Engine, including runs on real IBM quantum computers): data [LightSoldier7/rotational-relationship-lab-2](https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab-2), code [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2), DOI [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734).
+
+## Home
+
+The home of this work is the **Chilzer Quantum Lab™** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · GitHub <https://github.com/tchilzer2> · Hugging Face <https://huggingface.co/LightSoldier7>
+
+## Trademarks
+
+Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](https://github.com/tchilzer2/rotational-relationship-lab-3/blob/main/TRADEMARKS.md).
