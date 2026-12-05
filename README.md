@@ -163,3 +163,7 @@ Cite as: Chilzer, T. M., Jr. (2026). *Rotational Relationship Lab, part 1: Phase
 (this DOI always resolves to the latest version).
 
 License: text CC BY 4.0; code MIT.
+
+## Home
+
+The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
